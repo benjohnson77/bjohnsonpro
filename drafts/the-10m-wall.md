@@ -138,7 +138,9 @@ You'll recognize it if:
 
 **Button:** Book an intro call
 
-**Under the button:** `[CONFIRM: call length]` minutes. No pitch deck. You'll leave knowing your first move.
+**Under the button:** 30 minutes on Zoom. No pitch deck. You'll leave knowing your first move.
+
+**Booking link:** https://calendly.com/bjohnson_pro/consultation
 
 ---
 
@@ -161,8 +163,7 @@ You'll recognize it if:
 
 **[CONFIRM] items:**
 1. A short story for wall #1 (or any wall) from one of Ben's seven companies.
-2. Intro call length.
-3. Podcast link and episodes to map to each wall.
+2. Podcast link and episodes to map to each wall.
 
 **Opinions stated as Ben's point of view** (please confirm you'd say these on a call):
 - "The ones that got through didn't spend more on technology. They made a handful of decisions earlier."
