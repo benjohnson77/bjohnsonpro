@@ -1,0 +1,15 @@
+<header class="site-header">
+  <nav class="container nav" aria-label="Main">
+    <a class="brand" href="{{ "/" | relURL }}">Ben Johnson <span>· Fractional CTO</span></a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+    <div class="nav__menu" id="nav-menu">
+      <ul class="nav__links">
+        {{- $current := . }}
+        {{- range site.Menus.main }}
+        <li><a href="{{ .URL }}"{{ if $current.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a></li>
+        {{- end }}
+        <li><a class="btn btn--primary btn--small" href="{{ site.Params.calendly }}">Book a call</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>

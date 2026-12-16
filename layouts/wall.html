@@ -1,0 +1,51 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">A field guide for CEOs</p>
+    <h1>The $10M Wall</h1>
+    <p class="lead">What got you to $10M was speed: a few good people, a few good tools and a lot of hustle. Past $10M, that same setup starts slowing you down.</p>
+    <div class="prose mt-6">
+      <p>I've spent 25 years building and scaling software companies. Every one of them hit some version of this wall. The ones that got through didn't spend more on technology. They made a handful of decisions earlier.</p>
+      <p>Here are the five places it shows up, how to spot each one, and the first move I'd make.</p>
+    </div>
+    <nav aria-label="The five walls">
+      <ol class="wall-nav">
+        {{- range $i, $w := hugo.Data.walls }}
+        <li><a class="btn btn--secondary btn--small" href="#{{ $w.slug }}">0{{ add $i 1 }} {{ $w.title }}</a></li>
+        {{- end }}
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<div class="container">
+  {{- range $i, $w := hugo.Data.walls }}
+  <article class="wall" id="{{ $w.slug }}" aria-labelledby="{{ $w.slug }}-title">
+    <div class="wall__num" aria-hidden="true">0{{ add $i 1 }}</div>
+    <div>
+      <h2 id="{{ $w.slug }}-title">{{ $w.title }}</h2>
+      <p class="wall__line">{{ $w.line }}</p>
+      <div class="wall__cols">
+        <div>
+          <h3 class="label">You'll recognize it if</h3>
+          <ul class="checks">
+            {{- range $w.signs }}<li>{{ . }}</li>{{ end }}
+          </ul>
+        </div>
+        <div>
+          <h3 class="label">Why it breaks past $10M</h3>
+          <p class="muted">{{ $w.why }}</p>
+          {{ with $w.lesson }}<p class="lesson">{{ . }}</p>{{ end }}
+          <div class="first-move">
+            <h3 class="label">First move</h3>
+            <p>{{ $w.first }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+  {{- end }}
+</div>
+
+{{ partial "cta.html" (dict "heading" "How many sounded familiar?" "body" "If it's two or more, the wall is already costing you. Let's talk through where you are and what I'd fix first.") }}
+{{ end }}

@@ -1,0 +1,37 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">For founders · Venture Studio Light</p>
+    <h1>Building from zero? You don't have to do the technology alone.</h1>
+    <p class="lead">I advise a small group of founders each year as their fractional CTO, in exchange for equity instead of a cash fee. I remember what the first $10M takes, and I love helping people get there.</p>
+    <a class="btn btn--primary" href="{{ site.Params.calendly }}">Book a call to apply</a>
+    <p class="cta-note">Tell me what you're building. If it's a fit, we'll talk about next steps.</p>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="how-heading">
+  <div class="container">
+    <h2 id="how-heading">How it works</h2>
+    <div class="cards mt-6">
+      <div class="card"><span class="numeral">01</span><h3>An advisor, not a vendor</h3><p>I act as your fractional CTO: architecture, sequencing and the technical decisions that matter early. No cash advisory fee. Equity terms depend on the company, and we discuss them on the call.</p></div>
+      <div class="card"><span class="numeral">02</span><h3>A software factory to build on</h3><p>First-time builders don't need engineers on staff, a GitHub account or servers to learn. You build on the factory and pay for what you use, with coaching on requirements, customers and go-to-market.</p></div>
+      <div class="card"><span class="numeral">03</span><h3>A commitment that grows with you</h3><p>We start small and add more as the business proves itself. Once you have paying customers, you can move to a managed team.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="stories-heading">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">What it looks like</p>
+      <h2 id="stories-heading">Founders building real businesses.</h2>
+    </div>
+    <div class="prose">
+      <p><strong>A custom home builder and his son</strong> built their business software on the factory over about six months. They signed their first paying subscriber, another builder, this fall.</p>
+      <p><strong>A first-time founder in Iowa</strong> built a personal organizing tool and is closing a design partnership with a nonprofit that serves people in recovery.</p>
+    </div>
+  </div>
+</section>
+
+{{ partial "cta.html" (dict "heading" "Building something? Let's talk about it." "body" "A short call is the first step for every founder I work with.") }}
+{{ end }}

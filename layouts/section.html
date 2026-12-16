@@ -1,0 +1,23 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">{{ .Title }}</p>
+    <h1>Practical writing for CEOs who are scaling.</h1>
+    <p class="lead">Technology, teams and AI, in plain business terms. Organized around <a href="{{ "the-10m-wall/" | relURL }}">the $10M Wall</a>.</p>
+  </div>
+</section>
+<section class="section section--surface">
+  <div class="container">
+    {{- with .RegularPages.ByDate.Reverse }}
+    <ul class="post-list">
+      {{- range . }}
+      <li><span class="subtle">{{ .Date.Format "January 2, 2006" }}</span><br><a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ with .Description }}<p class="muted">{{ . }}</p>{{ end }}</li>
+      {{- end }}
+    </ul>
+    {{- else }}
+    <p class="empty">The first articles are on their way. Until then, the <a href="{{ "the-10m-wall/" | relURL }}">$10M Wall</a> is the best place to start.</p>
+    {{- end }}
+  </div>
+</section>
+{{ partial "cta.html" (dict "heading" "Have a question you'd like answered?" "body" "Bring it to a short call.") }}
+{{ end }}

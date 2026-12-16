@@ -1,10 +1,52 @@
 baseURL: 'http://localhost/'
-languageCode: 'en-us'
-title: "Ben Johnson's Website"
+locale: 'en-US'
+title: 'Ben Johnson'
+enableRobotsTXT: true
+
+taxonomies: {}
+
+outputs:
+  home: [HTML]
+  section: [HTML]
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
 params:
-  port_name: "Ben Johsnon"
-  twitter: "https://x.com/bjohnson_pro"
-  facebook: "https://www.facebook.com/benjohnson77"
-  instagram: "https://www.instagram.com/bjohnson.pro"
+  description: "Fractional CTO and advisor to CEOs of $10M to $100M companies. I help get your systems, teams and AI plans ready for the next stage."
+  author: "Ben Johnson"
+  location: "Frisco, Texas"
+  calendly: "https://calendly.com/bjohnson_pro/consultation"
+  callLength: "30 minutes on Zoom"
+  ctaLabel: "Book an intro call"
   linkedin: "https://www.linkedin.com/in/benjaminrjohnson/"
-  github: "https://github.com/benjohnson77"
+  particle41: "https://www.particle41.com"
+  podcast:
+    name: "Particle Accelerator"
+    feed: "https://feeds.buzzsprout.com/2299838.rss"
+    buzzsprout: "https://www.buzzsprout.com/2299838"
+    apple: "https://podcasts.apple.com/us/podcast/id1741027895"
+    episodesShown: 9
+
+menus:
+  main:
+    - name: "The $10M Wall"
+      pageRef: "/the-10m-wall"
+      weight: 10
+    - name: "About"
+      pageRef: "/about"
+      weight: 20
+    - name: "Insights"
+      pageRef: "/insights"
+      weight: 30
+    - name: "Podcast"
+      pageRef: "/podcast"
+      weight: 40
+    - name: "Founders"
+      pageRef: "/venture-studio"
+      weight: 50
+    - name: "Speaking"
+      pageRef: "/speaking"
+      weight: 60

@@ -1,0 +1,33 @@
+{{- /* Latest podcast episodes, read from the RSS feed at build time. Pass an int: how many to show. */ -}}
+{{- $n := . -}}
+{{- $items := slice -}}
+{{- with try (resources.GetRemote site.Params.podcast.feed) -}}
+  {{- with .Err -}}
+    {{- warnf "Podcast feed unavailable: %s" . -}}
+  {{- else with .Value -}}
+    {{- $data := . | transform.Unmarshal -}}
+    {{- with $data.channel.item -}}
+      {{- $items = cond (reflect.IsSlice .) . (slice .) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if $items -}}
+<div class="episodes">
+  {{- range first $n $items }}
+  {{- $title := .title -}}
+  {{- if reflect.IsSlice $title }}{{ $title = index $title 0 }}{{ end -}}
+  {{- $title = $title | htmlUnescape -}}
+  {{- $parts := split $title "|" -}}
+  {{- $name := index $parts 0 | strings.TrimSpace -}}
+  {{- $guest := "" -}}
+  {{- if gt (len $parts) 1 }}{{ $guest = index $parts 1 | strings.TrimSpace }}{{ end -}}
+  <a class="episode" href="{{ .link }}">
+    <span class="episode__date">{{ (time .pubDate).Format "Jan 2, 2006" }}</span>
+    <span class="episode__title">{{ $name }}</span>
+    {{ with $guest }}<span class="episode__guest">with {{ . }}</span>{{ end }}
+  </a>
+  {{- end }}
+</div>
+{{- else -}}
+<p class="empty">Episodes are loading from the show feed. Listen on <a href="{{ site.Params.podcast.apple }}">Apple Podcasts</a> or <a href="{{ site.Params.podcast.buzzsprout }}">Buzzsprout</a>.</p>
+{{- end -}}

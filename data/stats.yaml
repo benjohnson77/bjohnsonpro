@@ -1,0 +1,10 @@
+# Proof strip under the home hero. Only sourced numbers.
+# Pending Ben's confirmation of the company list: { value: "7", label: "companies taken from zero to $10M+" }
+- value: "25+"
+  label: "years building software, since 1998"
+- value: "2"
+  label: "exits, to LegalZoom and DockMaster"
+- value: "115"
+  label: "Particle Accelerator podcast episodes"
+- value: "$10M to $100M"
+  label: "the stage I help CEOs through"

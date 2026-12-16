@@ -1,0 +1,4 @@
+---
+title: "Insights"
+description: "Practical writing for CEOs of $10M to $100M companies on technology, teams and AI, organized around the $10M Wall."
+---

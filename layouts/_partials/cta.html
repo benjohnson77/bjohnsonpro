@@ -1,0 +1,13 @@
+{{- /* Closing call to action. Pass a dict with "heading" and optional "body". */ -}}
+<section class="section section--surface closing" aria-labelledby="cta-heading">
+  <div class="container closing__box">
+    <div>
+      <h2 id="cta-heading">{{ .heading }}</h2>
+      {{ with .body }}<p>{{ . }}</p>{{ end }}
+    </div>
+    <div>
+      <a class="btn btn--primary" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }}</a>
+      <p class="cta-note">{{ site.Params.callLength }}. No pitch deck. You'll leave knowing your first move.</p>
+    </div>
+  </div>
+</section>

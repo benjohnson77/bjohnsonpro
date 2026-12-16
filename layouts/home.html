@@ -1,12 +1,119 @@
-<html lang="{{ .Site.LanguageCode }}">
-  {{ partial "header.html" . }}
-  <body>
-    {{ partial "menu.html" .}}
+{{ define "main" }}
+<section class="hero">
+  <div class="container hero__grid">
+    <div>
+      <p class="eyebrow">Fractional CTO · Advisor to CEOs</p>
+      <h1>Your company has outgrown the technology that got it here.</h1>
+      <p class="lead">I help CEOs of $10M to $100M companies get their systems, teams and AI plans ready for the next stage. I've spent 25 years building and scaling software companies, so I know what breaks.</p>
+      <p class="actions">
+        <a class="btn btn--primary" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }}</a>
+        <a class="btn btn--secondary" href="{{ "the-10m-wall/" | relURL }}">See the $10M Wall</a>
+      </p>
+      <p class="cta-note">{{ site.Params.callLength }}. No pitch deck.</p>
+    </div>
+    <figure class="hero__photo">
+      <img src="{{ "img/placeholder-headshot.svg" | relURL }}" alt="Ben Johnson" width="800" height="1000">
+    </figure>
+  </div>
+</section>
 
-    {{ partial "hero.html" . }}
-    <main id="main">
-      {{ .Page.Content }}
-    </main><!-- End #main -->
-    {{ partial "footer.html" . }}
-  </body>  
-</html>
+<section aria-label="Track record">
+  <div class="container">
+    <dl class="stats">
+      {{- range hugo.Data.stats }}
+      <div class="stat"><dt class="stat__label">{{ .label }}</dt><dd class="stat__value">{{ .value }}</dd></div>
+      {{- end }}
+    </dl>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="wall-heading">
+  <div class="container">
+    <div class="walls-head">
+      <div>
+        <p class="eyebrow">The $10M Wall</p>
+        <h2 id="wall-heading">Five things that break between $10M and $100M.</h2>
+      </div>
+      <p class="lead">Most companies hit the same wall somewhere past $10M. The business still works. The technology was built for a smaller company.</p>
+    </div>
+    <ol class="wall-list">
+      {{- range $i, $w := hugo.Data.walls }}
+      <li>
+        <span class="numeral" aria-hidden="true">0{{ add $i 1 }}</span>
+        <h3><a href="{{ printf "the-10m-wall/#%s" $w.slug | relURL }}">{{ $w.title }}</a></h3>
+        <p>{{ $w.line }}</p>
+      </li>
+      {{- end }}
+    </ol>
+    <p class="mt-6"><a class="quiet" href="{{ "the-10m-wall/" | relURL }}">See all five, and what to do first →</a></p>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="help-heading">
+  <div class="container">
+    <p class="eyebrow">How I help</p>
+    <h2 id="help-heading" class="measure">A senior technology leader at your table, for as much time as you need.</h2>
+    <div class="cards mt-7">
+      <div class="card">
+        <span class="numeral">Fractional CTO</span>
+        <h3>I own the technology plan.</h3>
+        <p>A regular seat on your leadership team. I set the roadmap, manage vendors and the team, and answer to you, without the cost of a full-time hire.</p>
+      </div>
+      <div class="card">
+        <span class="numeral">CTO advisory</span>
+        <h3>A second opinion before the big call.</h3>
+        <p>For CEOs facing a specific decision: a rebuild, a vendor, an AI investment, a diligence process. We work through it together, in plain business terms.</p>
+      </div>
+      <div class="card">
+        <span class="numeral">A team to build it</span>
+        <h3>Engineers who ship the plan.</h3>
+        <p>When the plan needs hands, my firm <a href="{{ site.Params.particle41 }}">Particle41</a> provides software, DevOps and data engineers who work to your outcomes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="about-heading">
+  <div class="container split split--photo">
+    <div class="photo"><img src="{{ "img/placeholder-family.svg" | relURL }}" alt="Ben Johnson with his family" width="1200" height="800" loading="lazy"></div>
+    <div>
+      <p class="eyebrow">About Ben</p>
+      <h2 id="about-heading">I've been where you are, more than once.</h2>
+      <div class="prose">
+        <p>I started writing software in 1998. Since then I've built booking engines, ad platforms and legal technology. I co-founded Legalinc, which LegalZoom acquired in 2018, and I was CTO at Dockworks when DockMaster acquired it in 2023.</p>
+        <p>Today I run Particle41 and serve as a fractional CTO. Home is Frisco, Texas, with my wife, {{ hugo.Data.family.spouse }}, and our four kids.</p>
+      </div>
+      <p><a class="quiet" href="{{ "about/" | relURL }}">Read my story →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="podcast-heading">
+  <div class="container">
+    <div class="walls-head">
+      <div>
+        <p class="eyebrow">The Particle Accelerator podcast</p>
+        <h2 id="podcast-heading">Conversations with leaders who are building through it.</h2>
+      </div>
+      <p class="lead">I talk with founders and operators about growth, technology and the hard decisions in between.</p>
+    </div>
+    {{ partial "episodes.html" 3 }}
+    <p class="mt-6"><a class="quiet" href="{{ "podcast/" | relURL }}">All episodes →</a></p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="founders-heading">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">For founders</p>
+      <h2 id="founders-heading">Building from zero?</h2>
+    </div>
+    <div class="prose">
+      <p>I love the startup community, and I remember what the first $10M takes. Through Venture Studio Light I advise a small group of founders each year in exchange for equity, not a cash fee.</p>
+      <p><a class="quiet" href="{{ "venture-studio/" | relURL }}">How Venture Studio Light works →</a></p>
+    </div>
+  </div>
+</section>
+
+{{ partial "cta.html" (dict "heading" "If your technology is starting to feel like the bottleneck, let's talk." "body" "Tell me where you are. I'll tell you what I'd fix first.") }}
+{{ end }}

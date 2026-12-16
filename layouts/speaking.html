@@ -1,0 +1,36 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container split split--photo">
+    <div>
+      <p class="eyebrow">Speaking</p>
+      <h1>Talks for CEOs and founders who are building something.</h1>
+      <p class="lead">Practical, story-driven talks from 25 years of building and scaling software companies. No hype, and one clear takeaway for every room.</p>
+      <a class="btn btn--primary" href="{{ site.Params.calendly }}">Ask about your event</a>
+    </div>
+    <div class="photo"><img src="{{ "img/placeholder-speaking.svg" | relURL }}" alt="Ben Johnson speaking" width="1200" height="800"></div>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="topics-heading">
+  <div class="container">
+    <h2 id="topics-heading">Topics</h2>
+    <div class="cards mt-6">
+      <div class="card"><span class="numeral">For CEOs</span><h3>The $10M Wall</h3><p>The five things that break between $10M and $100M, how to spot them early, and the first move for each.</p></div>
+      <div class="card"><span class="numeral">For founders and owners</span><h3>Build what someone else wants to own</h3><p>What I learned co-founding Legalinc and selling it to LegalZoom three years later, and why the habits that make a company sellable also make it easier to run.</p></div>
+      <div class="card"><span class="numeral">For founders</span><h3>Zero to $10M</h3><p>What the first $10M actually takes: the technology decisions that matter early and the ones that can wait.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="past-heading">
+  <div class="container split">
+    <h2 id="past-heading">Recent</h2>
+    <ul class="post-list">
+      <li><span class="subtle">November 2026</span><br><strong>Mind &amp; Machine DFW</strong>, Plano, Texas: "What I learned in 2026"</li>
+      <li><span class="subtle">Ongoing</span><br><strong>Host, <a href="{{ "podcast/" | relURL }}">{{ site.Params.podcast.name }}</a></strong>: more than 100 conversations with founders and operators</li>
+    </ul>
+  </div>
+</section>
+
+{{ partial "cta.html" (dict "heading" "Planning an event for business leaders?" "body" "Tell me about the audience and what you want them to walk away with.") }}
+{{ end }}

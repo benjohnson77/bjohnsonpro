@@ -1,0 +1,48 @@
+# The $10M Wall. A single source for the home page summary and the full /the-10m-wall page.
+- slug: duct-tape-systems
+  title: "Duct-tape systems"
+  line: "Your tools don't talk to each other, so your people do it by hand."
+  signs:
+    - "Someone re-types the same data into your CRM, accounting and operations tools."
+    - "Month-end takes a week, and two reports never show the same number."
+    - "Every few new customers means another hire in operations."
+  why: "At $3M, a few smart people bridging the gaps is cheap. At $30M, that manual work grows with every customer, and so does payroll. Revenue goes up and margins go down."
+  first: "Map every place your team enters the same data twice. Fix the two most expensive handoffs before you buy any new software."
+- slug: the-hero-problem
+  title: "The hero problem"
+  line: "One person or one vendor holds the keys to the business."
+  signs:
+    - "You hear \"only she knows how that works\" more than once a quarter."
+    - "An agency hosts your code, your cloud account or your domain in its own name."
+    - "A key developer's vacation feels like a business risk."
+  why: "Heroes are how small companies move fast. At scale, they're a single point of failure. Investors and buyers see it, and they price it in."
+  first: "Confirm the company owns its code, cloud accounts, domains and passwords, in the company's name. Then write down how to run the three systems you couldn't live without for a week."
+- slug: ai-without-a-plan
+  title: "AI without a plan"
+  line: "Everyone's experimenting. Nothing's in production."
+  signs:
+    - "Your team pastes customer data into public AI tools, and there's no policy on it."
+    - "You've run pilots that looked great in a demo and never shipped."
+    - "Your board asks for an AI strategy, and you don't have a clear answer."
+  why: "AI works on the data you already have. If your data is scattered, AI projects stall. Meanwhile, tools nobody manages create risk you can't see."
+  first: "Pick one workflow with a clear cost and clean data. Ship one working thing in 30 to 60 days. At the same time, set a one-page policy on what data can go into which tools."
+- slug: the-diligence-gap
+  title: "The diligence gap"
+  line: "Your company works, but it can't prove it."
+  signs:
+    - "A large customer's security questionnaire stalls a deal for weeks."
+    - "Nobody can explain what your cloud bill buys, or why it's growing faster than revenue."
+    - "There's no current picture of how your systems fit together."
+    - "It isn't clear that every developer and contractor signed over their code."
+  why: "Bigger customers, lenders, investors and buyers all start asking hard questions. Every gap they find becomes a delay or a discount."
+  lesson: "LegalZoom acquired Legalinc, the company I co-founded, in 2018. The lesson I took from that sale: build what someone else wants to own. That starts years before anyone makes an offer."
+  first: "Answer the questions a buyer would ask today, while you still have time to fix the answers."
+- slug: the-empty-chair
+  title: "The empty chair"
+  line: "Nobody at the leadership table owns technology."
+  signs:
+    - "You're the CTO by default, and you didn't sign up for it."
+    - "Vendors set your roadmap, and you can't tell whether their estimates are fair."
+    - "Technology spend is a line item nobody can defend or challenge."
+  why: "Technology decisions now move margin, valuation and risk. Without a senior owner, they get made by whoever is closest: a vendor, a developer, or you at 11pm."
+  first: "You may not need a full-time CTO yet. You do need someone senior who owns the technology plan and answers to you."

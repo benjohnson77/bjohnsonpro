@@ -1,0 +1,21 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Podcast</p>
+    <h1>{{ site.Params.podcast.name }}</h1>
+    <p class="lead">Conversations with founders and operators about growth, technology and the hard decisions in between. More than 100 episodes, hosted by me.</p>
+    <div class="listen">
+      <a class="btn btn--secondary" href="{{ site.Params.podcast.apple }}">Apple Podcasts</a>
+      <a class="btn btn--secondary" href="{{ site.Params.podcast.buzzsprout }}">All platforms</a>
+    </div>
+  </div>
+</section>
+<section class="section section--surface" aria-labelledby="latest-heading">
+  <div class="container">
+    <h2 id="latest-heading">Latest episodes</h2>
+    {{ partial "episodes.html" site.Params.podcast.episodesShown }}
+    <p class="mt-6"><a class="quiet" href="{{ site.Params.podcast.buzzsprout }}">Browse every episode →</a></p>
+  </div>
+</section>
+{{ partial "cta.html" (dict "heading" "Rather talk about your company than listen?" "body" "Book a short call and we'll talk about where you are.") }}
+{{ end }}
