@@ -47,9 +47,9 @@ Today I run Particle41, a software and data engineering firm, and I serve as a f
 
 I'm a Christian. I hope it shows less in what I say and more in how I treat people.
 
-I live in Frisco, Texas, with my wife, Rachel, and our four kids: Dillin (`[age]`), Tyler (`[age]`), Calvin (`[age]`) and Holly Claire (`[age]`).
+I live in Frisco, Texas, with my wife, `[CONFIRM: Rachel or Rachele]`, and our four kids: Dillin (23), Tyler (20), Calvin (12) and Holly Claire (7).
 
-`[CONFIRM: birth years so ages update automatically, and optionally years married]`
+Ages are as of September 2026 and are stored in one data file, so updating them each year is a one-line change.
 
 ---
 
@@ -96,5 +96,5 @@ Also: advisor to Arrivalist; DevOps leadership at BookShout and IntelliCentrics 
 
 **[CONFIRM] items:**
 1. Which seven companies, and which reached $70M (and whether that's revenue).
-2. The kids' birth years, and optionally years married.
+2. Your wife's name is spelled "Rachel" in your family note but "Rachele" in your texts. Which is right?
 3. "Today it helps companies scale from $10M to $100M" as the Particle41 description.
