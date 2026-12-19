@@ -1,13 +1,13 @@
 {{ define "main" }}
+{{- /* Copy reviewed with the buyer-critic loop, Dec 2026. See docs/copy-review/. Run /critique before changing hero copy. */ -}}
 <section class="hero">
   <div class="container hero__grid">
     <div>
-      <p class="eyebrow">Fractional CTO · Advisor to founders</p>
-      <h1>Your company has outgrown the technology that got it here.</h1>
-      <p class="lead">I help founders of $10M to $100M companies get their systems, teams and AI plans ready for the next stage. I've spent 25 years building and scaling companies, so I know what breaks.</p>
+      <p class="eyebrow">Fractional CTO for founders of $10M to $100M companies</p>
+      <h1>Your technology plan needs an owner. It shouldn't be you.</h1>
+      <p class="lead">Your lead developer keeps the lights on. Your board wants an AI plan. You're deciding technology at 11pm. I'll own it with your team, not around them, and answer to you. In 2 to 3 weeks you get a written 90-day plan your team can run, and I stay to lead it. Fixed price, $7,500 to $15,000, agreed up front.</p>
       <p class="actions">
         <a class="btn btn--primary" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }}</a>
-        <a class="btn btn--secondary" href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">See the $10M Wall</a>
       </p>
       <p class="cta-note">{{ site.Params.callLength }}. No pitch deck.</p>
     </div>
@@ -34,7 +34,7 @@
         <p class="eyebrow">The $10M Wall</p>
         <h2 id="wall-heading">Five things that break between $10M and $100M.</h2>
       </div>
-      <p class="lead">Most companies hit the same wall somewhere past $10M. The business still works. The technology was built for a smaller company.</p>
+      <p class="lead">You're the CTO by default, and you didn't sign up for it. Your tools don't talk to each other, so your people re-type data by hand. One developer holds the keys. Past $10M, every one of those costs you: revenue goes up and margins go down, and when investors or big customers look closely, every gap becomes a delay or a discount.</p>
     </div>
     <ol class="wall-list">
       {{- range $i, $w := hugo.Data.walls }}
@@ -49,26 +49,62 @@
   </div>
 </section>
 
-<section class="section section--surface" aria-labelledby="help-heading">
+<section class="section section--surface" aria-labelledby="plan-heading">
   <div class="container">
-    <p class="eyebrow">How I help</p>
-    <h2 id="help-heading" class="measure">A senior technology leader at your table, for as much time as you need.</h2>
+    <p class="eyebrow">How we'll work</p>
+    <h2 id="plan-heading" class="measure">A small first step, then a plan your team can run.</h2>
     <div class="cards mt-7">
       <div class="card">
-        <span class="numeral">Fractional CTO</span>
-        <h3>I own the technology plan.</h3>
-        <p>A regular seat on your leadership team. I set the roadmap, lead the team, and answer to you, without the cost of a full-time hire.</p>
+        <span class="numeral">01 · Assessment</span>
+        <h3>2 to 3 weeks, fixed price.</h3>
+        <p>I review your systems, team, spend and risk against the five Wall problems. You get a written report you keep, even if you stop there. $7,500 to $15,000, agreed before we start, and credited if you continue.</p>
       </div>
       <div class="card">
-        <span class="numeral">CTO advisory</span>
-        <h3>A second opinion before the big call.</h3>
-        <p>For founders facing a specific decision: a rebuild, a build-or-buy choice, an AI investment, a diligence process. We work through it together, in plain business terms.</p>
+        <span class="numeral">02 · Workshop</span>
+        <h3>Half a day with your leadership team.</h3>
+        <p>We turn the assessment into a 90-day plan: who does what, by when, with the cost and impact of each item.</p>
       </div>
       <div class="card">
-        <span class="numeral">A team to build it</span>
-        <h3>Engineers who ship the plan.</h3>
-        <p>When the plan needs hands, my firm <a href="{{ site.Params.particle41 }}">Particle41</a> provides software, DevOps and data engineers who work to your outcomes.</p>
+        <span class="numeral">03 · Engagement</span>
+        <h3>I own the plan and answer to you.</h3>
+        <p>A weekly slot with your leadership team and same-business-day replies. Month to month after the first 90 days, and you can leave with 30 days' notice.</p>
       </div>
+    </div>
+    <div class="prose mt-7">
+      <p>A full-time CTO costs $250K to $400K a year fully loaded. You get senior ownership of the plan for a fraction of that.</p>
+      <p><strong>Particle41 is optional.</strong> I'll help you judge your current team and any vendor honestly. If I recommend my own team, I'll tell you why, and you're free to get a second quote. When you need hands, <a href="{{ site.Params.particle41 }}">my team</a> has shipped 100+ products with me, including at companies I helped build that were later acquired.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="proof-heading">
+  <div class="container">
+    <p class="eyebrow">Proof</p>
+    <h2 id="proof-heading" class="measure">What it looks like in practice.</h2>
+    <div class="cards mt-7">
+      <div class="card">
+        <span class="numeral">Optic Systems</span>
+        <h3>A flagship product, about 18 months early.</h3>
+        <p>Optic builds 360-degree video inspection technology for community associations. Its next camera system captured far more data than its software could handle. My team worked inside the platform for eight to nine months alongside Optic's developers and its hardware firm, and Optic unveiled the system at the CAI Annual Conference in June 2026.</p>
+        <p class="mt-6">"The timeline on that camera got moved up almost a year and a half."<br><span class="subtle">Wesley Hunt, President and Co-Founder, Optic Systems, on the Particle Accelerator podcast</span></p>
+      </div>
+      <div class="card">
+        <span class="numeral">AI, in our own company first</span>
+        <h3>More than $100,000 a year in vendor spend, gone.</h3>
+        <p>At Particle41 we run the business on our own AI agents. Before I recommend AI to you, I've already used it to cut our own annual vendor spend by more than $100,000.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="after-heading">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">What we work toward</p>
+      <h2 id="after-heading">You're back to being the CEO.</h2>
+    </div>
+    <div class="prose">
+      <p>Month-end closes in days, not a week. Your board's AI question has an answer. The hard questions from big customers and investors already have good answers. And technology decisions have an owner who isn't you.</p>
     </div>
   </div>
 </section>
@@ -80,37 +116,10 @@
       <p class="eyebrow">About Ben</p>
       <h2 id="about-heading">I've been where you are, more than once.</h2>
       <div class="prose">
-        <p>I started writing software in 1998. Since then I've built booking engines, ad platforms and legal technology. I co-founded Legalinc, which LegalZoom acquired in 2018, and I was CTO at Dockworks when DockMaster acquired it in 2023.</p>
+        <p>I started writing software in 1998. I've been on the founding or early team of five companies that were acquired: OneTravel, Travel Ad Network (later Travora Media), Arrivalist (AirDNA), Legalinc (LegalZoom) and Dockworks (DockMaster). I co-founded Legalinc, was CTO with equity at Dockworks, and stayed at LegalZoom through its IPO.</p>
         <p>Today I run Particle41 and serve as a fractional CTO. Home is Frisco, Texas, with my wife, {{ hugo.Data.family.spouse }}, and our four kids.</p>
       </div>
       <p><a class="quiet" href="{{ (site.GetPage "/about").RelPermalink }}">Read my story →</a></p>
-    </div>
-  </div>
-</section>
-
-<section class="section section--surface" aria-labelledby="podcast-heading">
-  <div class="container">
-    <div class="walls-head">
-      <div>
-        <p class="eyebrow">The Particle Accelerator podcast</p>
-        <h2 id="podcast-heading">Conversations with leaders who are building through it.</h2>
-      </div>
-      <p class="lead">I talk with founders and operators about growth, technology and the hard decisions in between.</p>
-    </div>
-    {{ partial "episodes.html" 3 }}
-    <p class="mt-6"><a class="quiet" href="{{ (site.GetPage "/podcast").RelPermalink }}">All episodes →</a></p>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="founders-heading">
-  <div class="container split">
-    <div>
-      <p class="eyebrow">For early-stage founders</p>
-      <h2 id="founders-heading">Building from zero?</h2>
-    </div>
-    <div class="prose">
-      <p>I love the startup community, and I remember what the first $10M takes. Through Venture Studio Light I advise a small group of founders each year in exchange for equity, not a cash fee.</p>
-      <p><a class="quiet" href="{{ (site.GetPage "/venture-studio").RelPermalink }}">How Venture Studio Light works →</a></p>
     </div>
   </div>
 </section>

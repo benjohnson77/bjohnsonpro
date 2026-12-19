@@ -1,10 +1,10 @@
-# Proof strip under the home hero. Only sourced numbers.
-# Pending Ben's confirmation of the company list: { value: "7", label: "companies taken from zero to $10M+" }
+# Proof strip under the home hero. Only sourced numbers (see docs/copy-review/facts.md).
+# Acquisitions moved to the About copy: fresh buyer-critics read them as aimed at founders who want to sell.
+- value: "100+"
+  label: "products shipped with my team"
 - value: "25+"
-  label: "years building software, since 1998"
-- value: "2"
-  label: "exits, to LegalZoom and DockMaster"
-- value: "115"
-  label: "Particle Accelerator podcast episodes"
+  label: "years building and scaling companies"
+- value: "2 to 3 wks"
+  label: "to a written 90-day plan"
 - value: "$10M to $100M"
   label: "the stage I help founders through"

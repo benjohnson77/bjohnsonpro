@@ -1,5 +1,6 @@
 # Career timeline. Source: Ben's LinkedIn profile (2026-12-16). Most recent first.
-# To mark one of the seven companies Ben took from zero to $10M+, add `tenM: true` once confirmed.
+# Exit badges: the five acquired companies Ben counts (Dec 2026): OneTravel, Travel Ad Network, Arrivalist, Legalinc, Dockworks.
+# OneTravel's acquirer and year are not yet confirmed publicly; see docs/copy-review/facts.md.
 - years: "2014 to now"
   company: "Particle41"
   role: "Founder and CEO"
@@ -33,11 +34,13 @@
 - years: "2007 to 2010"
   company: "Travel Ad Network"
   role: "VP of Engineering"
-  note: "Ran all technology for a New York ad network: ad server, inventory and CRM."
+  note: "Ran all technology for a New York ad network: ad server, inventory and CRM. Renamed Travora Media in 2011; its ad network business was acquired in 2013."
+  exit: true
 - years: "2001 to 2007"
   company: "OneTravel"
   role: "Director of Software Development"
-  note: "Built the air, car and hotel booking engine and launched all three in under a year."
+  note: "Built the air, car and hotel booking engine and launched all three in under a year. OneTravel is now part of Fareportal."
+  exit: true
 - years: "1998 to 1999"
   company: "Experian"
   role: "Consultant"
