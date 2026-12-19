@@ -9,7 +9,7 @@ Every claim on bjohnson.pro must be true, approved and checkable. A buyer who ca
 
 ## Steps
 
-1. Collect the copy in scope: the files Ben names, or `git diff main` across `layouts/`, `content/` and `data/`.
+1. Collect the copy in scope: the files Ben names, or `git diff origin/main` across `layouts/`, `content/` and `data/`.
 2. List every claim: numbers, dates, prices, client names, quotes, results, exits and roles, and promises (terms, response times, guarantees).
 3. For each claim, find the matching line in `docs/copy-review/facts.md` and classify it:
    - **Approved**: matches facts.md exactly.
