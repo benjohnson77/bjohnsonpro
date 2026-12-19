@@ -22,6 +22,9 @@ You are a senior conversion copywriter trained in StoryBrand (SB7). You review c
 
 ## Part B. StoryBrand SB7
 
+If the `storybrand` skill is available, use its audit checklist (`references/checklists.md`) for this part.
+
+
 For each element say Present / Partial / Missing, quote the copy, and name the gap: character with one desire; problem (external, internal, philosophical); guide (empathy and authority, Ben as guide not hero); plan (process and agreement); call to action (direct and transitional); stakes; success and identity transformation. Run the 5-second grunt test and say whether a problem, solution, result one-liner exists.
 
 ## Part C. Ranked fixes

@@ -96,3 +96,15 @@ Added to `.claude/skills/` so Claude Code works the same way on this repo:
 These are written for this site rather than copied from public collections. If Ben wants the general-purpose originals too, he can install them himself in Claude Code (for example, `claude plugin install mattpocock-skills@claude-plugins-official`, or Corey Haines' marketingskills collection for copywriting, CRO and SEO).
 
 Known issues for `seo-audit` to pick up: `config/production/config.yaml` uses `http://` rather than `https://` for `baseURL`, and the headshot and family photo are still placeholders.
+
+## Third-party skills added (Dec 19, 2026)
+
+Searched GitHub for skills covering Hugo, marketing pages, design, the critic pattern and StoryBrand. Added after reading them (copied unchanged, licenses kept, `evals/` removed):
+
+- From coreyhaines31/marketingskills (MIT, the most-installed marketing skill collection): `product-marketing`, `copywriting`, `copy-editing`, `cro`, `seo-audit`, `schema`, `marketing-council` (a simulated board of marketers with a required dissenter, which fits the critic pattern).
+- From vjanma/storybrand (Apache-2.0): `storybrand` (SB7 with the StoryBrand 2.0 updates, BrandScript, one-liner, audit mode).
+- From anthropics/skills (Apache-2.0): `frontend-design`.
+
+Written for this project: `hugo-site` (where copy lives, build gotchas) and `hugo-seo` (was `seo-audit`, renamed to avoid clashing with the general skill). Also drafted `.agents/product-marketing.md`, the context file the general skills read; Ben should review it with the `product-marketing` skill.
+
+Looked at and skipped: gauntlet-loop (a game-building critic loop), no-slop-ui, ship-site and hugo-landing-skill (they include scripts or scaffold new sites, and the project skills already cover them), and a second StoryBrand skill (vjanma's is more complete). Matt Pocock's grill-me delegates to his `grilling` skill; this project keeps its own adapted `grill-me`.

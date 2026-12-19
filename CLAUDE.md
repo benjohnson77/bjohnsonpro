@@ -27,18 +27,37 @@ Before making a copy change Ben asks for, check it against the critics' findings
 
 ## Skills and agents in this project
 
+Project-specific (written for this site):
+
 | Use it when | Tool |
 |---|---|
-| Before writing anything new: agree the plan first | `grill-me` skill ("grill me") |
-| Any visible copy change | `/critique` (runs `buyer-critic` and `copy-critic`) |
-| Adding proof or asking "can we say this?" | `claim-check` skill |
-| Turning a client story into proof | `case-study` skill |
-| Not enough booked calls, or launching a page | `page-cro` skill |
-| Search and AI-assistant visibility | `seo-audit` skill |
-| Writing for Insights | `insight-post` skill |
-| Before merging or deploying | `pre-publish` skill |
+| Before writing anything new: agree the plan first | `grill-me` ("grill me") |
+| Any visible copy change | `/critique` (runs the `buyer-critic` and `copy-critic` agents) |
+| Adding proof or asking "can we say this?" | `claim-check` |
+| Turning a client story into proof | `case-study` |
+| Not enough booked calls, or launching a page | `page-cro` |
+| Search and AI-assistant checks specific to this build | `hugo-seo` |
+| Editing templates, data files or the build | `hugo-site` |
+| Writing for Insights | `insight-post` |
+| Before merging or deploying | `pre-publish` |
 
-Default order for new work: `grill-me`, then draft, then `claim-check`, then `/critique`, then `pre-publish`.
+General-purpose (third-party, see `.claude/skills/THIRD_PARTY_SKILLS.md`):
+
+| Use it when | Skill |
+|---|---|
+| Messaging, one-liner, BrandScript, or a StoryBrand audit of a page | `storybrand` |
+| Writing or rewriting page copy | `copywriting` |
+| Tightening existing copy (seven sweeps) | `copy-editing` |
+| Conversion review of a page | `cro` (with `page-cro`) |
+| Full SEO audit | `seo-audit` (with `hugo-seo`) |
+| Structured data (JSON-LD) | `schema` |
+| A second opinion from conflicting marketing lenses (simulated, clearly labeled) | `marketing-council` |
+| Updating positioning, audience, voice and proof in `.agents/product-marketing.md` | `product-marketing` |
+| Visual design changes | `frontend-design` (within `DESIGN.md`) |
+
+The general skills read `.agents/product-marketing.md` for context. Where they conflict with this file (em dashes, invented proof, sale-focused framing), this file wins, and every claim still has to be in `docs/copy-review/facts.md`.
+
+Default order for new work: `grill-me`, then `storybrand` or `copywriting` to draft, then `claim-check`, then `/critique`, then `pre-publish`.
 
 ## Open items
 

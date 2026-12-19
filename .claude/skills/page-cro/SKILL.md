@@ -7,6 +7,8 @@ description: Conversion review of a bjohnson.pro page for the $10M to $100M CEO 
 
 The only conversion that matters is a booked intro call (Calendly, `site.Params.calendly`) from a non-technical CEO of a $10M to $100M company. Review the rendered page, not the template code: build with Hugo and read the HTML, or run `/critique` for the persona view.
 
+For general CRO frameworks and experiment ideas, also load the `cro` skill. This skill adds what is specific to this site and buyer.
+
 ## Check, in this order
 
 1. **First screen.** Does the hero name the buyer's situation, the offer, a low-risk first step and the price signal? One primary button only?
