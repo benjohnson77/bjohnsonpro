@@ -25,6 +25,21 @@ Before making a copy change Ben asks for, check it against the critics' findings
 - Hero and headline changes must reach 9/10 or better from a fresh `buyer-critic` (a new subagent that has not seen earlier rounds). A critic that has watched the drafts evolve tends to drift upward; don't count its score.
 - Log meaningful reviews and decisions in `docs/copy-review/` (one dated file per review).
 
+## Skills and agents in this project
+
+| Use it when | Tool |
+|---|---|
+| Before writing anything new: agree the plan first | `grill-me` skill ("grill me") |
+| Any visible copy change | `/critique` (runs `buyer-critic` and `copy-critic`) |
+| Adding proof or asking "can we say this?" | `claim-check` skill |
+| Turning a client story into proof | `case-study` skill |
+| Not enough booked calls, or launching a page | `page-cro` skill |
+| Search and AI-assistant visibility | `seo-audit` skill |
+| Writing for Insights | `insight-post` skill |
+| Before merging or deploying | `pre-publish` skill |
+
+Default order for new work: `grill-me`, then draft, then `claim-check`, then `/critique`, then `pre-publish`.
+
 ## Open items
 
 See the "Open items" section of the latest review in `docs/copy-review/`.

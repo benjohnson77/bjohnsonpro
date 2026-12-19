@@ -80,3 +80,19 @@ Leanware (8): named person, published monthly price, meet before committing. Rey
 8. Hide Insights from the menu until it has articles. Reconsider "Loving. Disciplined. Powerful." on About.
 9. Confirm the Particle41 second-quote promise before it ships.
 10. Run `/critique` on the About and Wall pages (not yet re-reviewed).
+
+## Project skills added (Dec 19, 2026)
+
+Added to `.claude/skills/` so Claude Code works the same way on this repo:
+
+- `grill-me`: one-question-at-a-time interview before any new copy (adapted from Matt Pocock's MIT skill).
+- `claim-check`: every claim against `facts.md`; flags stretched, unapproved or conflicting claims.
+- `page-cro`: conversion review focused on booked intro calls.
+- `seo-audit`: technical, on-page and AI-search audit of the built Hugo site.
+- `case-study`: turns approved client material into proof, following the confidentiality rule.
+- `insight-post`: plans and drafts Insights articles around the $10M Wall.
+- `pre-publish`: build, copy rules, claims, placeholders, links, mobile and critic score before shipping.
+
+These are written for this site rather than copied from public collections. If Ben wants the general-purpose originals too, he can install them himself in Claude Code (for example, `claude plugin install mattpocock-skills@claude-plugins-official`, or Corey Haines' marketingskills collection for copywriting, CRO and SEO).
+
+Known issues for `seo-audit` to pick up: `config/production/config.yaml` uses `http://` rather than `https://` for `baseURL`, and the headshot and family photo are still placeholders.
