@@ -3,7 +3,7 @@
   <div class="container">
     <p class="eyebrow">{{ .Title }}</p>
     <h1>Practical writing for CEOs who are scaling.</h1>
-    <p class="lead">Technology, teams and AI, in plain business terms. Organized around <a href="{{ "the-10m-wall/" | relURL }}">the $10M Wall</a>.</p>
+    <p class="lead">Technology, teams and AI, in plain business terms. Organized around <a href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">the $10M Wall</a>.</p>
   </div>
 </section>
 <section class="section section--surface">
@@ -15,7 +15,7 @@
       {{- end }}
     </ul>
     {{- else }}
-    <p class="empty">The first articles are on their way. Until then, the <a href="{{ "the-10m-wall/" | relURL }}">$10M Wall</a> is the best place to start.</p>
+    <p class="empty">The first articles are on their way. Until then, the <a href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">$10M Wall</a> is the best place to start.</p>
     {{- end }}
   </div>
 </section>

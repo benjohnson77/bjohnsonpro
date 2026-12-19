@@ -7,7 +7,7 @@
       <p class="lead">I help CEOs of $10M to $100M companies get their systems, teams and AI plans ready for the next stage. I've spent 25 years building and scaling software companies, so I know what breaks.</p>
       <p class="actions">
         <a class="btn btn--primary" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }}</a>
-        <a class="btn btn--secondary" href="{{ "the-10m-wall/" | relURL }}">See the $10M Wall</a>
+        <a class="btn btn--secondary" href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">See the $10M Wall</a>
       </p>
       <p class="cta-note">{{ site.Params.callLength }}. No pitch deck.</p>
     </div>
@@ -40,12 +40,12 @@
       {{- range $i, $w := hugo.Data.walls }}
       <li>
         <span class="numeral" aria-hidden="true">0{{ add $i 1 }}</span>
-        <h3><a href="{{ printf "the-10m-wall/#%s" $w.slug | relURL }}">{{ $w.title }}</a></h3>
+        <h3><a href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}#{{ $w.slug }}">{{ $w.title }}</a></h3>
         <p>{{ $w.line }}</p>
       </li>
       {{- end }}
     </ol>
-    <p class="mt-6"><a class="quiet" href="{{ "the-10m-wall/" | relURL }}">See all five, and what to do first →</a></p>
+    <p class="mt-6"><a class="quiet" href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">See all five, and what to do first →</a></p>
   </div>
 </section>
 
@@ -83,7 +83,7 @@
         <p>I started writing software in 1998. Since then I've built booking engines, ad platforms and legal technology. I co-founded Legalinc, which LegalZoom acquired in 2018, and I was CTO at Dockworks when DockMaster acquired it in 2023.</p>
         <p>Today I run Particle41 and serve as a fractional CTO. Home is Frisco, Texas, with my wife, {{ hugo.Data.family.spouse }}, and our four kids.</p>
       </div>
-      <p><a class="quiet" href="{{ "about/" | relURL }}">Read my story →</a></p>
+      <p><a class="quiet" href="{{ (site.GetPage "/about").RelPermalink }}">Read my story →</a></p>
     </div>
   </div>
 </section>
@@ -98,7 +98,7 @@
       <p class="lead">I talk with founders and operators about growth, technology and the hard decisions in between.</p>
     </div>
     {{ partial "episodes.html" 3 }}
-    <p class="mt-6"><a class="quiet" href="{{ "podcast/" | relURL }}">All episodes →</a></p>
+    <p class="mt-6"><a class="quiet" href="{{ (site.GetPage "/podcast").RelPermalink }}">All episodes →</a></p>
   </div>
 </section>
 
@@ -110,7 +110,7 @@
     </div>
     <div class="prose">
       <p>I love the startup community, and I remember what the first $10M takes. Through Venture Studio Light I advise a small group of founders each year in exchange for equity, not a cash fee.</p>
-      <p><a class="quiet" href="{{ "venture-studio/" | relURL }}">How Venture Studio Light works →</a></p>
+      <p><a class="quiet" href="{{ (site.GetPage "/venture-studio").RelPermalink }}">How Venture Studio Light works →</a></p>
     </div>
   </div>
 </section>
