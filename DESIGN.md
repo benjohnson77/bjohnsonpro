@@ -58,7 +58,7 @@ Running text is capped at `--measure: 68ch`.
 - **Secondary button:** transparent background, 1px `--border`, `--text` label; on hover the border turns `--text-muted`.
 - **Quiet link:** `--primary` text with an arrow (→) and no underline; it underlines on hover and focus.
 - **Inline links:** `--text`, with a 1px `--primary` underline offset 3px.
-- **Navigation:** sticky, `--bg` at 92% opacity with a bottom border. Name on the left, links on the right, and "Book a call" as the primary button. Below 860px it collapses into a disclosure menu.
+- **Navigation:** sticky, `--bg` at 92% opacity with a bottom border. Name on the left, links on the right, and "Book a call" as the primary button. Below 960px it collapses into a disclosure menu.
 - **Wall list:** a numbered list in large `--primary` numerals, not identical cards. Each row has a title, a one-liner and "You'll recognize it if" checks.
 - **Timeline:** a vertical rule on `--surface`, with the year in `--text-subtle` and the company in `--text`.
 - **Stat strip:** three or four facts in a row, with large numbers in `--text` and labels in `--text-subtle`. Only real, sourced numbers.
