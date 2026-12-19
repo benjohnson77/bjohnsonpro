@@ -26,7 +26,7 @@ Items marked `[CONFIRM: ...]` need Ben's input before publishing.
 | | Wall | One line |
 |---|---|---|
 | 1 | **Duct-tape systems** | Your tools don't talk to each other, so your people do it by hand. |
-| 2 | **The hero problem** | One person or one vendor holds the keys to the business. |
+| 2 | **The hero problem** | One person holds the keys to the business. |
 | 3 | **AI without a plan** | Everyone's experimenting. Nothing's in production. |
 | 4 | **The diligence gap** | Your company works, but it can't prove it to a buyer, lender or big customer. |
 | 5 | **The empty chair** | Nobody at the leadership table owns technology. |
@@ -69,11 +69,11 @@ You'll recognize it if:
 
 ### 2. The hero problem
 
-**One person or one vendor holds the keys to the business.**
+**One person holds the keys to the business.**
 
 You'll recognize it if:
 - You hear "only she knows how that works" more than once a quarter.
-- An agency hosts your code, your cloud account or your domain in its own name.
+- Your code, cloud account or domain sits in one person's name, not the company's.
 - A key developer's vacation feels like a business risk.
 
 **Why it breaks past $10M:** Heroes are how small companies move fast. At scale, they're a single point of failure. Investors and buyers see it, and they price it in.
@@ -121,10 +121,10 @@ You'll recognize it if:
 
 You'll recognize it if:
 - You're the CTO by default, and you didn't sign up for it.
-- Vendors set your roadmap, and you can't tell whether their estimates are fair.
+- Your roadmap is set by whoever asks loudest, and you can't tell whether estimates are fair.
 - Technology spend is a line item nobody can defend or challenge.
 
-**Why it breaks past $10M:** Technology decisions now move margin, valuation and risk. Without a senior owner, they get made by whoever is closest: a vendor, a developer, or you at 11pm.
+**Why it breaks past $10M:** Technology decisions now move margin, valuation and risk. Without a senior owner, they get made by whoever is closest: a developer, a department head, or you at 11pm.
 
 **First move:** You may not need a full-time CTO yet. You do need someone senior who owns the technology plan and answers to you.
 
