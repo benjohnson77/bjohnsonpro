@@ -63,3 +63,5 @@ With Option 1, the About line could become:
 ## Decision and copy (Dec 19, 2026)
 
 Ben chose the six-area scorecard. A fresh buyer-critic scored hero versions that list the six areas at 5 to 6 ("a vendor's feature list"; "your team" on a dashboard sounds like watching people) against 7 for the plain-language line. So the About hero keeps "what's being built, what it costs and what's at risk" and now says the dashboard "starts with the assessment". The six areas are listed in the assessment step of "How we'll work" (home, About, Wall), with team shown as a whole, never per developer.
+
+Ben: the data is pulled automatically (facts.md). Added "It updates itself, so your developers don't keep it current by hand." Fresh critic on "How we'll work": 7/10. Applied its first fix (plain words before the six-area list; report line first). Open: whether a client keeps the dashboard after stopping at the assessment (the critic's biggest lift), what it connects to, and who owns the plan (subhead says "your team can run", engagement says "I own the plan").
