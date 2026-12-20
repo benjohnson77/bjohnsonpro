@@ -13,6 +13,7 @@ Only claims listed here go on the site. Add a fact only when Ben confirms it, an
   - OneTravel: now part of Fareportal. Ben chose to leave the acquirer and year unnamed (Dec 19, 2026).
 - Founder and CEO of Particle41 since 2014. Particle41 has shipped 100+ products with Ben.
 - Based in Frisco, Texas.
+- Approved by Ben as written on the site (Dec 19, 2026): his wife Rachele and their four kids with names and ages (data/family.yaml); "I'm a Christian" line on About; DevOps leadership at BookShout and IntelliCentrics (2013 to 2015); Colorado School of Mines; timeline role descriptions.
 
 ## Offer (confirmed by Ben, Dec 2026)
 
@@ -45,6 +46,7 @@ Only claims listed here go on the site. Add a fact only when Ben confirms it, an
   - About 30 days to a proof of concept and about 90 more to a beta users could test; the platform hosted 1.8 million minutes of music lessons in its launch year. Don't state a launch year (the case study says both 2021 and 2022).
   - Ben has invested in Forte. Approved disclosure: "I'm also an investor in Forte." No amounts.
   - The quotes are Hunter's words from the published case study; quote them exactly.
+- Approved by Ben as written on the site (Dec 19, 2026): Optic "builds 360-degree video inspection technology for community associations"; home outcome line "Month-end closes in days, not a week."; home stakes line "revenue goes up and margins go down, and when investors or big customers look closely, every gap becomes a delay or a discount"; "a full-time CTO costs $250K to $400K a year fully loaded".
 - Particle41's own AI agents: cut annual vendor spend by more than $100,000 while increasing adoption and efficiency. Source: Ben (Dec 2026). Efficiency has no number yet; don't claim one.
 
 ## Not yet approved (don't use)
