@@ -95,3 +95,40 @@ Every round named the same blocker: no proof of Ben as a client's CTO (only Part
 5. "30 minutes on Zoom. No pitch deck." and the workshop's "who does what, by when".
 6. Family names, ages and the faith line: keep public?
 7. Real photos; OneTravel acquirer and year; production `baseURL` to https.
+
+## Optic in place of Bizee (Dec 19, 2026)
+
+Ben chose Wesley Hunt's podcast quotes as the About proof instead of waiting for Bizee. Added the case study's other approved quotes to facts.md. The About hero now carries "one super team" and "moved up almost a year and a half", credited to Particle41's work alongside Optic's own developers, with a link to the episode. The quote moved out of "My story" so it appears once.
+
+Fresh buyer-critic: best version 7/10. The quote proves the "with your developers, not around them" promise, but the critic still read it as proof of the firm, not of Ben. To reach 9 it needs one on-record line about Ben's personal role at Optic. The case-study notes say the podcast doesn't give Ben a CTO title, so nothing on the page claims one.
+
+## Ben's role at Optic, from basic-memory (Dec 19, 2026)
+
+Source: Ben's vault, Optic leadership calls (Aug 18, Sep 8, Sep 29 2026) and Synemi and OS leadership meetings (Aug to Oct 2026). Ben holds a weekly call with Wesley Hunt and sits in the weekly leadership meeting. He set the product team's process (product owners, then designers, then developers, with Storybook and a design sign-off), flagged sales decks describing features that weren't production-ready, and proposed the system-of-record line between Optic and Synemi. Particle41's leads run day-to-day delivery.
+
+Limits: the vault notes start in Aug 2026, after the podcast, so the role can't be credited with the year and a half. Internal meetings aren't public, so any role line needs Wesley's OK. Wesley's vault profile calls Optic part of "Ben's Synemi / Optic Systems venture ecosystem"; if Ben has equity, the quote needs a disclosure.
+
+Fresh buyer-critic, best 7/10 (R3). Proposed caption, not on the site, pending Wesley's approval:
+
+> At Optic I'm in the weekly leadership meeting. I set the product team's process from design to release, flagged when sales was promising features that weren't ready, and drew the line between Optic's platform and a related product. My firm, Particle41, supplies engineers alongside Optic's own. You don't need Particle41 to work with me: the plan is written for your developers, and if it ever recommends outside engineers, you choose who.
+
+The critic estimates 8 with the last sentence. A 9 needs a public link between one of Ben's decisions and the year and a half.
+
+## Role caption, disclosure and shorter hero (Dec 19, 2026)
+
+Ben confirmed Wesley's OK for the role line and chose a minimal equity disclosure ("I'm also an investor in Optic."), recorded in facts.md.
+
+| Version | Hero | Page |
+|---|---|---|
+| Role caption + quote inside the hero | 7 | 6 |
+| Proof separated from role, plan wording fixed | 6 | 6.5 |
+| Short hero (situation, offer, first-step price); Optic quote, disclosure and role moved into "My story" | **8** | **7** |
+
+Shipped: the short hero. Fixed along the way: the hero had said the 2 to 3 weeks produce the plan (the workshop does); the layout implied Ben's current role caused the year and a half; the trimmed "one super team" quote dropped "in my opinion"; Particle41's description now matches everywhere.
+
+What every round still names, all needing Ben:
+1. Proof of Ben as CTO from a client he hasn't invested in (Bizee), or a Wesley quote about Ben himself, kept with the investor disclosure.
+2. A client cap: how many companies at once, and who covers when Ben is at Particle41.
+3. Is the half-day workshop included in the $7,500 to $15,000?
+4. The board's AI question on About (the $100K result could move into the story).
+5. Unapproved career titles and dates, the Arrivalist and Travel Ad Network acquisition padding, two values sections, family details.

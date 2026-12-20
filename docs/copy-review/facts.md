@@ -27,6 +27,10 @@ Only claims listed here go on the site. Add a fact only when Ben confirms it, an
 ## Proof
 
 - Optic Systems (approved by Wesley Hunt, Dec 2026): Particle41 worked inside Optic's platform for eight to nine months; Optic unveiled its new camera system at the CAI Annual Conference in June 2026; Wesley Hunt on the Particle Accelerator podcast: "The timeline on that camera got moved up almost a year and a half." Full draft: CMO/Case Studies/optic_systems_inspection_platform.md.
+  - Other approved Wesley Hunt quotes from the same podcast and case study: "If we didn't have your team, this camera system that we're unveiling at CAI would be a year or two from now, at least." and "The three teams have come together to create one super team, in my opinion." (The three teams: Optic's own developers, Particle41, and a hardware engineering firm.)
+  - Ben's role at Optic, approved by Wesley Hunt (per Ben, Dec 19, 2026): in the weekly leadership meeting; set the product team's process from design to release; flagged when sales was promising features that weren't ready; drew the line between Optic's platform and a related product. Source: Ben's leadership-call notes, Aug to Oct 2026. Don't tie this role to the year and a half, which came before these notes.
+  - Ben has a material connection to Optic beyond Particle41 (Dec 19, 2026). Any Optic quote needs a short disclosure of it; amounts and details stay private. Approved wording: "I'm also an investor in Optic."
+  - Ben used Optic as his proof in place of Bizee (Dec 19, 2026). The podcast quotes are about Particle41's work: don't call Ben Optic's CTO, and describe his role only as approved above.
 - Particle41's own AI agents: cut annual vendor spend by more than $100,000 while increasing adoption and efficiency. Source: Ben (Dec 2026). Efficiency has no number yet; don't claim one.
 
 ## Not yet approved (don't use)
