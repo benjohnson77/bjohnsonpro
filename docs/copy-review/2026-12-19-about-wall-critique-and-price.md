@@ -132,3 +132,11 @@ What every round still names, all needing Ben:
 3. Is the half-day workshop included in the $7,500 to $15,000?
 4. The board's AI question on About (the $100K result could move into the story).
 5. Unapproved career titles and dates, the Arrivalist and Travel Ad Network acquisition padding, two values sections, family details.
+
+## About lead: visibility and live dashboard (Dec 19, 2026)
+
+Removed the repeated "answer to you" from the lead (the headline keeps it). Ben's line "I give the visibility that drives confidence in the decisions that need to be made" scored 6 (abstract). With Ben's cadence (real time, visual dashboard, now in facts.md), a fresh critic scored: C (visibility + list) 5, D (live dashboard) 7, E 7, F 6. Shipped E:
+
+> I own the plan with your developers, not around them. You see what's being built, what it costs and what's at risk on a live dashboard, so you make those calls with confidence, not at 11pm on a hunch.
+
+To reach 8: an anonymized dashboard screenshot under the lead, and say whether the dashboard is part of the assessment or the engagement.
