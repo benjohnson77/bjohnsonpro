@@ -225,6 +225,7 @@ strong { font-weight: 600; }
   .wall__num { font-size: 2.5rem; }
   .timeline li { grid-template-columns: 1fr; gap: var(--s-1); padding-left: var(--s-5); }
   .stat__value { font-size: 1.5rem; }
+  .page-hero { padding-top: var(--s-8); }
 }
 @media (max-width: 480px) {
   .container { padding: 0 var(--s-4); }
