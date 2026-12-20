@@ -8,12 +8,12 @@
 - years: "2022 to 2023"
   company: "Dockworks"
   role: "CTO"
-  note: "Marine management software. Acquired by DockMaster in 2023."
+  note: "Led technology for marine management software."
   exit: true
 - years: "2018 to 2022"
   company: "LegalZoom"
   role: "Director of Software Engineering"
-  note: "Joined through the Legalinc acquisition and stayed through LegalZoom's IPO."
+  note: "Stayed on with the Legalinc team after it joined LegalZoom."
 - years: "2015 to 2018"
   company: "Legalinc"
   role: "Co-founder and CTO"
@@ -34,7 +34,7 @@
 - years: "2007 to 2010"
   company: "Travel Ad Network"
   role: "VP of Engineering"
-  note: "Ran all technology for a New York ad network: ad server, inventory and CRM. Renamed Travora Media in 2011; its ad network business was acquired in 2013."
+  note: "Ran all technology for a New York ad network: ad server, inventory and CRM. Renamed Travora Media in 2011."
   exit: true
 - years: "2001 to 2007"
   company: "OneTravel"
