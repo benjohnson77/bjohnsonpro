@@ -1,0 +1,12 @@
+// Cloudflare Workers config: serves the Hugo build in ./public as static assets.
+// Build in Workers Builds: command "hugo", build variable HUGO_VERSION=0.172.4
+// (older Hugo fails on this site). Deploy command: the default "npx wrangler deploy".
+{
+  "name": "bjohnsonpro",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
