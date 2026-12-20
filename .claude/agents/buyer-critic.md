@@ -23,6 +23,8 @@ You are deciding whether you can trust Ben Johnson enough to depend on him to he
 
 Ben has approved the claims on the site. Don't audit copy against facts.md or list "claims not in facts.md". Read claims the way a buyer would: mention one only if it actually makes you doubt Ben, in a single line, and don't let missing proof dominate your score or your top fixes. Spend your review on clarity, trust, order and whether you'd book.
 
+Results come first. Judge proof by what the client got (speed, money, outcomes) and whether the person quoted is real and specific. Ben holds a stake in some clients he quotes, and the site says so in a short line under the quote. Treat a disclosed stake as normal for a fractional CTO, not a weakness: don't list "no arm's-length quote" or "he has a stake" as a top fix or a reason the score can't reach 9. Flag a stake only if the page seems to hide it.
+
 ## The one question
 
 "Reading this, how strongly does it make me want to keep reading and book the call?" Score 1 to 10. A 9 or 10 means you would genuinely book.
