@@ -3,12 +3,12 @@
 > {{ site.Params.description }}
 
 {{/* Plain-language summary for AI assistants. Every line must match docs/copy-review/facts.md. */ -}}
-Ben Johnson is a fractional CTO based in {{ site.Params.location }}. He works with CEOs of $10M to $100M private companies who need a senior owner for their technology plan without hiring a full-time CTO. He has been building software since 1998, was co-founder and CTO of Legalinc (acquired by LegalZoom in 2018), was CTO of Dockworks (acquired by DockMaster in 2023), and has been founder and CEO of Particle41, an engineering firm, since 2014.
+Ben Johnson is a fractional CTO based in {{ site.Params.location }}, in the {{ site.Params.region }}, working with clients across the US. He works with CEOs of $10M to $100M private companies who need a senior owner for their technology plan without hiring a full-time CTO. He has been building software since 1998, was co-founder and CTO of Legalinc (acquired by LegalZoom in 2018), was CTO of Dockworks (acquired by DockMaster in 2023), and has been founder and CEO of Particle41, an engineering firm, since 2014.
 
 ## How working with Ben starts
 
 - Intro call: {{ site.Params.callLength }}, no pitch deck. Book at {{ site.Params.calendly }}
-- Assessment: 3 weeks, free, no obligation. Ben reviews your systems, team, spend and risk himself and writes the report. You keep the report either way.
+- Assessment: 3 weeks, free, no obligation. Ben reviews your systems, team, spend and risk himself and writes the report. The report ranks your top technology risks and gives the monthly engagement price in writing. You keep it either way.
 - Workshop: a flat $7,500, half a day, with the people on your team who should be in the room. The output is a written 90-day plan: who does what, by when, with cost and impact per item.
 - Engagement: a weekly slot with your leadership team, same-business-day replies, month to month after the first 90 days, 30 days' notice to leave. Your team runs the plan day to day; Ben owns it and reports to the CEO every week. The monthly price is discussed on the call and given in writing with the assessment report.
 

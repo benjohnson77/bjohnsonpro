@@ -26,6 +26,7 @@ params:
   description: "Fractional CTO and advisor to founders of $10M to $100M companies. I help get your systems, teams and AI plans ready for the next stage."
   author: "Ben Johnson"
   location: "Frisco, Texas"
+  region: "Dallas area"
   calendly: "https://calendly.com/bjohnson_pro/consultation"
   callLength: "30 minutes on Zoom"
   ctaLabel: "Book an intro call"

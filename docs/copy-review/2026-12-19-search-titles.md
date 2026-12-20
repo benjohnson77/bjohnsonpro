@@ -43,3 +43,11 @@ Ben accepted 8/10 for the home title on Dec 19, 2026, in place of the usual 9 fo
 Every phrase comes from approved copy: the Empty Chair wall ("CTO by default"), the Hero Problem wall ("One person holds the keys"), the hero (board's AI plan, own the plan with your team, report every week, free 3-week assessment).
 
 What would reach 9, per the critic: say what the buyer has after the three weeks, beyond "a report". `facts.md` only approves "a written report" for the assessment, so naming more needs Ben. "Free" with nothing attached reads as "what's the catch".
+
+## Home description, round 6 (after Ben confirmed what the assessment report contains)
+
+Ben confirmed (Dec 19, 2026) that the assessment report ranks the client's top technology risks and comes with the monthly price in writing. A fresh critic scored four descriptions with the title "Stop Being the CTO by Default | Fractional CTO". The winner was the one with "your top risks, ranked, and a price" (8): "the only option where I know what I walk away with." Its weakness: "a price" for what? Applied that one, with "a monthly price" so it reads as the ongoing work, not a project quote (156 characters):
+
+"One person holds the keys, and your board wants an AI plan. I'll own the plan with your team. Free 3-week assessment: top risks ranked, and a monthly price."
+
+Still 8 (accepted by Ben). What still stops a 9: the description doesn't say "so you stop being the CTO" outright, and "own the plan" could say more about what happens week to week.
