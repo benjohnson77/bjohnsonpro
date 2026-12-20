@@ -1,0 +1,29 @@
+{{- /* How we'll work: the plan, terms and price. Shared by home, About and the $10M Wall. */ -}}
+<section class="section section--surface" aria-labelledby="plan-heading">
+  <div class="container">
+    <p class="eyebrow">How we'll work</p>
+    <h2 id="plan-heading" class="measure">A free assessment, a $7,500 workshop, then a plan your team can run.</h2>
+    <div class="cards mt-7">
+      <div class="card">
+        <span class="numeral">01 · Assessment</span>
+        <h3>3 weeks, free.</h3>
+        <p>I review your systems, team, spend and risk against the {{ with site.GetPage "/the-10m-wall" }}{{ if eq .RelPermalink $.RelPermalink }}five problems above{{ else }}<a href="{{ .RelPermalink }}">five problems that break past $10M</a>{{ end }}{{ end }}. I do the review myself and write the report, and you keep it, with no obligation to go further. It's free because it's how we both find out whether I can help, before either of us spends money. We'll agree how much of your team's time it needs on the intro call.</p>
+      </div>
+      <div class="card">
+        <span class="numeral">02 · Workshop</span>
+        <h3>Half a day, $7,500.</h3>
+        <p>With whoever on your team should be in the room, we turn the assessment into a written 90-day plan: who does what, by when, with the cost and impact of each item.</p>
+      </div>
+      <div class="card">
+        <span class="numeral">03 · Engagement</span>
+        <h3>Your team runs the plan. I own it and answer to you.</h3>
+        <p>Every week you and I talk through the plan, and I meet with your leadership team. Same-business-day replies in between. Month to month after the first 90 days, and you can leave with 30 days' notice.</p>
+      </div>
+    </div>
+    <div class="prose mt-7">
+      <p><strong>Your live dashboard comes with the engagement, in the monthly price.</strong> You see what's being built, what it costs and what's at risk: delivery, cost, quality, security, uptime and your team as a whole, never one developer at a time. It reads your code and tickets, cloud billing, security scans and accounting with read-only access, and updates itself, so your developers don't keep it current by hand. It ends when the engagement ends.</p>
+      <p>You get the monthly price in writing with your assessment report, before you commit. It's locked for the first 90 days, and after that I give you 30 days' notice before any change. We'll talk about it on the intro call. For comparison, a full-time CTO costs $250K to $400K a year fully loaded.</p>
+      <p><strong>Particle41, the engineering firm I founded in 2014, is optional.</strong> I'll help you assess your current team and any vendor. If I recommend my own team, I'll tell you why, and you're free to get a second quote. When you need hands, <a href="{{ site.Params.particle41 }}">my team</a> has shipped 100+ products with me.</p>
+    </div>
+  </div>
+</section>

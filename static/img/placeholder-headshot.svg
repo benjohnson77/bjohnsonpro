@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="headshot of Ben">
+  <rect width="800" height="1000" fill="#1A1E25"/>
+  <rect x="0.5" y="0.5" width="799" height="999" fill="none" stroke="#262B33"/>
+  <circle cx="400" cy="420" r="142" fill="#262B33"/>
+  <path d="M150 780 Q400 520 650 780" fill="#262B33"/>
+  <text x="50%" y="92%" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="41" fill="#7A818C">Placeholder: headshot of Ben</text>
+</svg>

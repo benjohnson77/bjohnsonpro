@@ -1,12 +1,107 @@
-<html lang="{{ .Site.LanguageCode }}">
-  {{ partial "header.html" . }}
-  <body>
-    {{ partial "menu.html" .}}
+{{ define "main" }}
+{{- /* Copy reviewed with the buyer-critic loop, Dec 2026. See docs/copy-review/. Run /critique before changing hero copy. */ -}}
+<section class="hero">
+  <div class="container hero__grid">
+    <div>
+      <p class="eyebrow">Fractional CTO for founders of $10M to $100M companies</p>
+      <h1>Your technology plan needs an owner. It shouldn't be you.</h1>
+      <p class="lead">Your lead developer keeps the lights on. Your board wants an AI plan. You're deciding technology at 11pm. I'll own the plan with your team, not around them, and report to you every week. Start with a free 3-week assessment I do myself, so we both know whether I can help before you spend anything. You keep the report either way.</p>
+      <p class="actions">
+        <a class="btn btn--primary" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }}</a>
+      </p>
+      <p class="cta-note">{{ site.Params.callLength }}. No pitch deck.</p>
+    </div>
+    <figure class="hero__photo">
+      <img src="{{ "img/ben-headshot.jpg" | relURL }}" alt="Ben Johnson" width="800" height="1000">
+    </figure>
+  </div>
+</section>
 
-    {{ partial "hero.html" . }}
-    <main id="main">
-      {{ .Page.Content }}
-    </main><!-- End #main -->
-    {{ partial "footer.html" . }}
-  </body>  
-</html>
+<section aria-label="Track record">
+  <div class="container">
+    <dl class="stats">
+      {{- range hugo.Data.stats }}
+      <div class="stat"><dt class="stat__label">{{ .label }}</dt><dd class="stat__value">{{ .value }}</dd></div>
+      {{- end }}
+    </dl>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="wall-heading">
+  <div class="container">
+    <div class="walls-head">
+      <div>
+        <p class="eyebrow">The $10M Wall</p>
+        <h2 id="wall-heading">Five things that break between $10M and $100M.</h2>
+      </div>
+      <p class="lead">You're the CTO by default, and you didn't sign up for it. Your tools don't talk to each other, so your people re-type data by hand. One developer holds the keys. Past $10M, every one of those costs you: revenue goes up and margins go down, and when investors or big customers look closely, every gap becomes a delay or a discount.</p>
+    </div>
+    <ol class="wall-list">
+      {{- range $i, $w := hugo.Data.walls }}
+      <li>
+        <span class="numeral" aria-hidden="true">0{{ add $i 1 }}</span>
+        <h3><a href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}#{{ $w.slug }}">{{ $w.title }}</a></h3>
+        <p>{{ $w.line }}</p>
+      </li>
+      {{- end }}
+    </ol>
+    <p class="mt-6"><a class="quiet" href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">See all five, and what to do first →</a></p>
+  </div>
+</section>
+
+{{ partial "plan.html" . }}
+
+<section class="section" aria-labelledby="proof-heading">
+  <div class="container">
+    <p class="eyebrow">Proof</p>
+    <h2 id="proof-heading" class="measure">What it looks like in practice.</h2>
+    <div class="cards mt-7">
+      <div class="card">
+        <span class="numeral">Optic Systems</span>
+        <h3>A new camera system, almost a year and a half ahead.</h3>
+        <p>Optic builds 360-degree video inspection technology for community associations. My team worked inside the platform for eight to nine months alongside Optic's developers and its hardware firm, and Optic unveiled the system at the CAI Annual Conference in June 2026.</p>
+        <p class="mt-6">"The timeline on that camera got moved up almost a year and a half."<br><span class="subtle">Wesley Hunt, President and Co-Founder, Optic Systems, on the Particle Accelerator podcast. I also hold equity in Optic.</span></p>
+      </div>
+      <div class="card">
+        <span class="numeral">Forte</span>
+        <h3>Their CTO, from proof of concept to beta in about 120 days.</h3>
+        <p>"As soon as we partnered with Particle41, they staffed us with talented software developers that also included a project manager, a quality assurance person, and someone who served as a chief technology officer."<br><span class="subtle">Hunter McGranahan, Co-Founder and Chief Product Officer, Forte. I'm also an investor in Forte.</span></p>
+        <p class="mt-6">That CTO was me. Forte, an online music lessons company, hosted 1.8 million minutes of music lessons in its launch year.</p>
+      </div>
+      <div class="card">
+        <span class="numeral">AI, in our own company first</span>
+        <h3>More than $100,000 a year in vendor spend, gone.</h3>
+        <p>Before I recommend AI to you, I use it at Particle41. Our own AI agents have cut our annual vendor spend by more than $100,000.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--surface" aria-labelledby="after-heading">
+  <div class="container split">
+    <div>
+      <p class="eyebrow">What we work toward</p>
+      <h2 id="after-heading">You're back to being the CEO.</h2>
+    </div>
+    <div class="prose">
+      <p>Month-end closes in days, not a week. Your board's AI question has an answer. The hard questions from big customers and investors already have good answers. And technology decisions have an owner who isn't you.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="about-heading">
+  <div class="container">
+    <div>
+      <p class="eyebrow">About Ben</p>
+      <h2 id="about-heading">I run a company too. I know whose desk these decisions land on.</h2>
+      <div class="prose">
+        <p>I founded Particle41, an engineering firm, in 2014 and have run it since, so I make the calls you're making now: what to build, who to hire, what to stop paying for. You never have to hire Particle41 to work with me. Along the way I co-founded Legalinc and was its CTO, and later was CTO of Dockworks. I've been writing software since 1998.</p>
+        <p>Five companies I helped build, on the founding or early team, were later acquired, including Legalinc (by LegalZoom) and Dockworks (by DockMaster). Home is Frisco, Texas, with my wife, {{ hugo.Data.family.spouse }}, and our four kids.</p>
+      </div>
+      <p><a class="quiet" href="{{ (site.GetPage "/about").RelPermalink }}">Read my story →</a></p>
+    </div>
+  </div>
+</section>
+
+{{ partial "cta.html" (dict "heading" "If your technology is starting to feel like the bottleneck, let's talk." "body" "Tell me where you are. I'll tell you what I'd fix first.") }}
+{{ end }}

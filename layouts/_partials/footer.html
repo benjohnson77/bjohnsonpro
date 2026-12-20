@@ -1,0 +1,26 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div>
+        <h2>Ben Johnson</h2>
+        <p>Fractional CTO and advisor to founders of $10M to $100M companies. Founder and CEO of <a href="{{ site.Params.particle41 }}">Particle41</a>. Based in {{ site.Params.location }}.</p>
+        <p><a class="quiet" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }} →</a></p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          {{- range site.Menus.main }}
+          <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+          {{- end }}
+        </ul>
+      </nav>
+      <div>
+        <ul>
+          <li><a href="{{ site.Params.linkedin }}">LinkedIn</a></li>
+          <li><a href="{{ site.Params.podcast.apple }}">Podcast on Apple</a></li>
+          <li><a href="{{ site.Params.particle41 }}">Particle41</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer__base">© {{ now.Year }} Ben Johnson. All rights reserved.</p>
+  </div>
+</footer>

@@ -1,0 +1,13 @@
+{{ define "main" }}
+<article>
+  <section class="page-hero">
+    <div class="container">
+      {{ if .Date }}<p class="eyebrow">{{ .Date.Format "January 2, 2006" }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Description }}<p class="lead">{{ . }}</p>{{ end }}
+    </div>
+  </section>
+  <div class="container section"><div class="prose">{{ .Content }}</div></div>
+</article>
+{{ partial "cta.html" (dict "heading" "Want to talk about this for your company?" "body" "Book a short call.") }}
+{{ end }}

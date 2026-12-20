@@ -1,0 +1,78 @@
+{{ define "main" }}
+<section class="page-hero">
+  <div class="container split split--photo">
+    <div class="photo"><img src="{{ "img/ben-headshot.jpg" | relURL }}" alt="Ben Johnson" width="800" height="1000"></div>
+    <div>
+      <p class="eyebrow">About</p>
+      <h1>You're the CTO by default. Hand it to someone who answers to you.</h1>
+      <p class="lead">Your lead developer holds the keys, your board wants an AI answer, and the technology calls land on you. I've run Particle41, an engineering firm, since 2014, so I make those calls too. I own the plan with your developers, not around them, and once we work together you see what's being built, what it costs and what's at risk on a live dashboard.</p>
+      <p>First step: a free 3-week assessment. The written report is yours, whether or not we work together.</p>
+      <a class="btn btn--primary" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }}</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="story-heading">
+  <div class="container">
+    <div class="prose">
+      <h2 id="story-heading">My story</h2>
+      <p>What works at $5M quietly stops working at $30M. I call it <a href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">the $10M Wall</a>, and I've met it from both chairs: as a CTO, and since 2014 as founder and CEO of Particle41, a software and data engineering firm. So I make the same calls you do: what to build, who to hire, what to stop paying for. One of mine was putting our own AI agents to work, which cut our annual vendor spend by more than $100,000.</p>
+      <p>As your fractional CTO, my job is to take the CTO-by-default work off your plate: find the hard problem, put a plan in writing, and lead your team through it.</p>
+
+      <blockquote><p>"The timeline on that camera got moved up almost a year and a half."</p><p class="subtle">Wesley Hunt, President and Co-Founder, Optic Systems, on the Particle Accelerator podcast, about Particle41's engineering work inside Optic's platform. I also hold equity in Optic. <a href="https://youtu.be/UQUHQ8uOvoo">Hear him say it.</a></p></blockquote>
+      <p>Today I'm in Optic's weekly leadership meeting. I set the product team's process from design to release, flagged when sales was promising features that weren't ready, and drew the line between Optic's platform and a related product.</p>
+      <blockquote><p>"As soon as we partnered with Particle41, they staffed us with talented software developers that also included a project manager, a quality assurance person, and someone who served as a chief technology officer."</p><p class="subtle">Hunter McGranahan, Co-Founder and Chief Product Officer, Forte, in Particle41's published case study. I'm also an investor in Forte.</p></blockquote>
+      <p>That CTO was me. Forte, an online music lessons company, went from a proof of concept in about 30 days to a beta users could test about 90 days later, and hosted 1.8 million minutes of music lessons in its launch year.</p>
+
+      <h2>What I believe</h2>
+      <ul>
+        <li><strong>Technology is a business decision.</strong> If I can't explain it in terms of margin, speed or risk, it isn't ready for your leadership meeting.</li>
+        <li><strong>Ask before judging.</strong> A good question beats a confident opinion made without the facts.</li>
+        <li><strong>The company owns its technology, not one person.</strong> Code, accounts and know-how belong to the business, not to a single hero. That includes me.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+{{ partial "plan.html" . }}
+
+<section class="section" aria-labelledby="who-heading">
+  <div class="container">
+    <h2 id="who-heading">What working with me is like.</h2>
+    <div class="values">
+      <div><h3>I want you to win.</h3><p>In business and in life, and that includes your team.</p></div>
+      <div><h3>I deal in facts.</h3><p>And I own the outcome, including my own mistakes.</p></div>
+      <div><h3>I'll say the hard thing.</h3><p>With respect, and then I'll help you find a way through.</p></div>
+    </div>
+    <div class="mt-7">
+      <div class="prose">
+        <p>I'm a Christian. I hope it shows less in what I say and more in how I treat people.</p>
+        {{- $f := hugo.Data.family }}
+        {{- $kids := slice }}{{ range $f.kids }}{{ $kids = $kids | append (printf "%s (%d)" .name .age) }}{{ end }}
+        <p>I live in {{ site.Params.location }} with my wife, {{ $f.spouse }}, and our four kids: {{ delimit $kids ", " " and " }}.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="career-heading">
+  <div class="container">
+    <p class="eyebrow">Career</p>
+    <h2 id="career-heading">Since 1998, from booking engines to AI.</h2>
+    <ol class="timeline mt-6">
+      {{- range hugo.Data.timeline }}
+      <li>
+        <span class="timeline__years">{{ .years }}</span>
+        <div>
+          <span class="timeline__co">{{ .company }}</span> <span class="timeline__role">· {{ .role }}</span>
+          <p class="timeline__note">{{ .note }}</p>
+        </div>
+      </li>
+      {{- end }}
+    </ol>
+    <p class="subtle mt-6">Also: founding team at Arrivalist, and DevOps leadership at BookShout and IntelliCentrics (2013 to 2015). Education: Colorado School of Mines, Computer Science.</p>
+  </div>
+</section>
+
+{{ partial "cta.html" (dict "heading" "If your technology is starting to feel like the bottleneck, let's talk." "body" "Tell me where you are. I'll tell you what I'd fix first.") }}
+{{ end }}
