@@ -4,8 +4,8 @@
     <div class="photo"><img src="{{ "img/placeholder-headshot.svg" | relURL }}" alt="Ben Johnson" width="800" height="1000"></div>
     <div>
       <p class="eyebrow">About</p>
-      <h1>I've spent 25 years building the technology behind growing companies.</h1>
-      <p class="lead">Now I help founders of $10M to $100M companies do it with fewer surprises.</p>
+      <h1>You're the CTO by default. Hand it to someone who answers to you.</h1>
+      <p class="lead">I'm a fractional CTO for founders of $10M to $100M companies. In 2 to 3 weeks you get a written 90-day plan your team can run, for a fixed price of $7,500 to $15,000 agreed up front. Then I own it with your developers, not around them: a weekly slot with your leadership team and same-business-day replies, month to month after the first 90 days, so I'm still here after the plan is written.</p>
       <a class="btn btn--primary" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }}</a>
     </div>
   </div>
@@ -15,30 +15,31 @@
   <div class="container">
     <div class="prose">
       <h2 id="story-heading">My story</h2>
-      <p>I started writing software for Experian in 1998. By 2001 I was at OneTravel, building the engine that booked air, car and hotel. We took all three to market in under a year.</p>
-      <p>From there I spent a decade in New York ad tech and as a CTO for growing companies. That's where I learned the pattern behind <a href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">the $10M Wall</a>: what works at $5M quietly stops working at $30M.</p>
-      <p>In 2015 I co-founded Legalinc. We built a legal filing API whose partners included Stripe Atlas, Yahoo Small Business and Amazon. LegalZoom acquired us three years later, and I spent four years leading engineering there. Later, as CTO of Dockworks, I helped take marine software to 100+ businesses in two years before DockMaster acquired it in 2023.</p>
-      <p>Today I run <a href="{{ site.Params.particle41 }}">Particle41</a>, a software and data engineering firm, and I serve as a fractional CTO and advisor. The work I love most is sitting with a founder, naming the hard problem, and building the path through it.</p>
+      <p>I started writing software for Experian in 1998. By 2001 I was at OneTravel, building the engine that booked air, car and hotel.</p>
+      <p>From there I moved to New York ad tech, then served as CTO for growing companies. That's where I learned the pattern behind <a href="{{ (site.GetPage "/the-10m-wall").RelPermalink }}">the $10M Wall</a>: what works at $5M quietly stops working at $30M.</p>
+      <p>In 2015 I co-founded Legalinc, a legal filing API, as its CTO. LegalZoom acquired it in 2018, and I stayed at LegalZoom through its IPO. Later I was CTO of Dockworks, marine management software, until DockMaster acquired it in 2023.</p>
+      <p>Today I run Particle41, a software and data engineering firm, and I serve as a fractional CTO. If you're the CTO by default, my job is to take that off your plate: find the hard problem, put a plan in writing, and lead your team through it.</p>
+      <blockquote><p>"The timeline on that camera got moved up almost a year and a half."</p><p class="subtle">Wesley Hunt, President and Co-Founder, Optic Systems, on the Particle Accelerator podcast. Particle41, my engineering firm, worked inside Optic's platform for eight to nine months before it unveiled its new camera system in June 2026.</p></blockquote>
 
       <h2>What I believe</h2>
       <ul>
-        <li><strong>Technology is a business decision.</strong> If I can't explain it in terms of margin, speed, risk or valuation, it isn't ready for your leadership meeting.</li>
+        <li><strong>Technology is a business decision.</strong> If I can't explain it in terms of margin, speed or risk, it isn't ready for your leadership meeting.</li>
         <li><strong>Ask before judging.</strong> A good question beats a confident opinion made without the facts.</li>
-        <li><strong>Build what someone else wants to own.</strong> It's the lesson I took from selling Legalinc. The habits that make a company sellable also make it easier to run.</li>
+        <li><strong>The company owns its technology, not one person.</strong> Code, accounts and know-how belong to the business, not to a single hero. That includes me.</li>
       </ul>
     </div>
   </div>
 </section>
 
-<section class="section section--surface" aria-labelledby="who-heading">
+{{ partial "plan.html" . }}
+
+<section class="section" aria-labelledby="who-heading">
   <div class="container">
-    <p class="eyebrow">Who I am</p>
-    <h2 id="who-heading">Loving. Disciplined. Powerful.</h2>
-    <p class="lead measure">Those are the three words I try to live by.</p>
+    <h2 id="who-heading">What working with me is like.</h2>
     <div class="values">
-      <div><h3>Loving</h3><p>I want the people I work with to win, in business and in life.</p></div>
-      <div><h3>Disciplined</h3><p>I deal in facts and own the outcome. No victim stories.</p></div>
-      <div><h3>Powerful</h3><p>I'll say the hard thing, with respect, and then help you find a way through.</p></div>
+      <div><h3>I want you to win.</h3><p>In business and in life, and that includes your team.</p></div>
+      <div><h3>I deal in facts.</h3><p>And I own the outcome, including my own mistakes.</p></div>
+      <div><h3>I'll say the hard thing.</h3><p>With respect, and then I'll help you find a way through.</p></div>
     </div>
     <div class="split split--photo mt-7">
       <div class="photo"><img src="{{ "img/placeholder-family.svg" | relURL }}" alt="Ben Johnson with his family" width="1200" height="800" loading="lazy"></div>
@@ -55,20 +56,19 @@
 <section class="section" aria-labelledby="career-heading">
   <div class="container">
     <p class="eyebrow">Career</p>
-    <h2 id="career-heading">25 years, from booking engines to AI.</h2>
-    <p class="subtle"><span class="tag" aria-hidden="true">Exit</span> marks a company that was acquired.</p>
+    <h2 id="career-heading">Since 1998, from booking engines to AI.</h2>
     <ol class="timeline mt-6">
       {{- range hugo.Data.timeline }}
-      <li{{ if .exit }} class="is-exit"{{ end }}>
+      <li>
         <span class="timeline__years">{{ .years }}</span>
         <div>
-          <span class="timeline__co">{{ .company }}</span> <span class="timeline__role">· {{ .role }}</span>{{ if .exit }}<span class="tag">Exit</span>{{ end }}
+          <span class="timeline__co">{{ .company }}</span> <span class="timeline__role">· {{ .role }}</span>
           <p class="timeline__note">{{ .note }}</p>
         </div>
       </li>
       {{- end }}
     </ol>
-    <p class="subtle mt-6">Also: founding team at Arrivalist (acquired by AirDNA in 2023); DevOps leadership at BookShout and IntelliCentrics (2013 to 2015). Education: Colorado School of Mines, Computer Science.</p>
+    <p class="subtle mt-6">Five companies I was on the founding or early team of were acquired: OneTravel, Travel Ad Network, Arrivalist, Legalinc and Dockworks. Arrivalist was acquired by AirDNA in 2023. Also: DevOps leadership at BookShout and IntelliCentrics (2013 to 2015). Education: Colorado School of Mines, Computer Science.</p>
   </div>
 </section>
 

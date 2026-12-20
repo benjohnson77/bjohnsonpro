@@ -20,6 +20,7 @@ Only claims listed here go on the site. Add a fact only when Ben confirms it, an
 - Assessment: 2 to 3 weeks, fixed price $7,500 to $15,000 agreed up front, written report the client keeps, fee credited if they continue.
 - Workshop: half a day with the leadership team; output is a 90-day plan with cost and impact per item.
 - Engagement: weekly slot with the leadership team, same-business-day replies, month to month after the first 90 days, 30 days' notice to leave.
+- Monthly engagement price (confirmed by Ben, Dec 19 2026): no number is published on the site; it's discussed on the call. The client gets the monthly price in writing with the assessment report, before committing to the engagement. The quoted price is locked for the first 90 days. After that, Ben gives 30 days' notice before any price change.
 - Price framing: compared with a full-time hire. Market reference: a full-time CTO costs $250K to $400K fully loaded (fractionalpulse, 2026).
 - Particle41 is optional; Ben helps evaluate the client's team and other vendors. "If I recommend my own team, I'll tell you why, and you're free to get a second quote" is a promise: keep it only while Ben stands behind it.
 
@@ -33,4 +34,4 @@ Only claims listed here go on the site. Add a fact only when Ben confirms it, an
 - Healthcare transcript-analysis AI (Agilitas): needs client approval and a result.
 - Bizee SOC 2 case: cleared by Ben, but no client quote yet; Ben is Bizee's fractional CTO, which makes it the best "Ben as CTO" story once a quote exists.
 - Anderson Business Advisors (5% top-line, 11% EBITDA, ~100 hires avoided): approved, but Ben chose not to feature it on this site for now.
-- Monthly engagement price: not set.
+- A published monthly price number ("from $X a month"): Ben chose not to publish one (Dec 19 2026). See Offer.

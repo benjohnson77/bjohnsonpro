@@ -1,0 +1,28 @@
+{{- /* How we'll work: the plan, terms and price. Shared by home, About and the $10M Wall. */ -}}
+<section class="section section--surface" aria-labelledby="plan-heading">
+  <div class="container">
+    <p class="eyebrow">How we'll work</p>
+    <h2 id="plan-heading" class="measure">A fixed-price first step, then a plan your team can run.</h2>
+    <div class="cards mt-7">
+      <div class="card">
+        <span class="numeral">01 · Assessment</span>
+        <h3>2 to 3 weeks, fixed price.</h3>
+        <p>I review your systems, team, spend and risk against the {{ with site.GetPage "/the-10m-wall" }}{{ if eq .RelPermalink $.RelPermalink }}five problems above{{ else }}<a href="{{ .RelPermalink }}">five problems that break past $10M</a>{{ end }}{{ end }}. You get a written report you keep, even if you stop there. $7,500 to $15,000, agreed before we start, and credited if you continue.</p>
+      </div>
+      <div class="card">
+        <span class="numeral">02 · Workshop</span>
+        <h3>Half a day with your leadership team.</h3>
+        <p>We turn the assessment into a 90-day plan: who does what, by when, with the cost and impact of each item.</p>
+      </div>
+      <div class="card">
+        <span class="numeral">03 · Engagement</span>
+        <h3>I own the plan and answer to you.</h3>
+        <p>A weekly slot with your leadership team and same-business-day replies. Month to month after the first 90 days, and you can leave with 30 days' notice.</p>
+      </div>
+    </div>
+    <div class="prose mt-7">
+      <p>A full-time CTO costs $250K to $400K a year fully loaded. We'll talk about the monthly price on the intro call, and you get it in writing with your assessment report, before you commit. It's locked for the first 90 days, and after that I give you 30 days' notice before any change.</p>
+      <p><strong>Particle41 is optional.</strong> I'll help you assess your current team and any vendor. If I recommend my own team, I'll tell you why, and you're free to get a second quote. When you need hands, <a href="{{ site.Params.particle41 }}">my team</a> has shipped 100+ products with me.</p>
+    </div>
+  </div>
+</section>

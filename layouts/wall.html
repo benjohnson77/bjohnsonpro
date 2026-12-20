@@ -5,13 +5,13 @@
     <h1>The $10M Wall</h1>
     <p class="lead">What got you to $10M was speed: a few good people, a few good tools and a lot of hustle. Past $10M, that same setup starts slowing you down.</p>
     <div class="prose mt-6">
-      <p>I've spent 25 years building and scaling companies. Every one of them hit some version of this wall. The ones that got through didn't spend more on technology. They made a handful of decisions earlier.</p>
-      <p>Here are the five places it shows up, how to spot each one, and the first move I'd make.</p>
+      <p>Here are the five places it shows up, how to spot each one, and the first move I'd make. I'm a fractional CTO. I was co-founder and CTO of Legalinc, acquired by LegalZoom in 2018, and later CTO of Dockworks. I've been building software since 1998.</p>
     </div>
+    <a class="btn btn--primary mt-6" href="{{ site.Params.calendly }}">{{ site.Params.ctaLabel }}</a>
     <nav aria-label="The five walls">
       <ol class="wall-nav">
         {{- range $i, $w := hugo.Data.walls }}
-        <li><a class="btn btn--secondary btn--small" href="#{{ $w.slug }}">0{{ add $i 1 }} {{ $w.title }}</a></li>
+        <li><a class="quiet" href="#{{ $w.slug }}">0{{ add $i 1 }} {{ $w.title }}</a></li>
         {{- end }}
       </ol>
     </nav>
@@ -35,7 +35,7 @@
         <div>
           <h3 class="label">Why it breaks past $10M</h3>
           <p class="muted">{{ $w.why }}</p>
-          {{ with $w.lesson }}<p class="lesson">{{ . }}</p>{{ end }}
+          {{ with $w.proof }}<p class="lesson">{{ . }}</p>{{ end }}
           <div class="first-move">
             <h3 class="label">First move</h3>
             <p>{{ $w.first }}</p>
@@ -47,5 +47,13 @@
   {{- end }}
 </div>
 
-{{ partial "cta.html" (dict "heading" "How many sounded familiar?" "body" "If it's two or more, the wall is already costing you. Let's talk through where you are and what I'd fix first.") }}
+<section class="section" aria-label="Proof">
+  <div class="container prose">
+    <blockquote><p>"The timeline on that camera got moved up almost a year and a half."</p><p class="subtle">Wesley Hunt, President and Co-Founder, Optic Systems, on the Particle Accelerator podcast. Particle41 worked inside Optic's platform for eight to nine months before it unveiled its new camera system in June 2026.</p></blockquote>
+  </div>
+</section>
+
+{{ partial "plan.html" . }}
+
+{{ partial "cta.html" (dict "heading" "How many sounded familiar?" "body" "Bring the one that worries you most. We'll work out which to fix first, and whether an assessment makes sense.") }}
 {{ end }}
