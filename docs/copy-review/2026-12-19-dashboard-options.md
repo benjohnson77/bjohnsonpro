@@ -59,3 +59,7 @@ With Option 1, the About line could become:
 2. Who keeps it current: pulled automatically from Jira, cloud billing and code scans, or updated by Ben? (The buyer-critic's fear is that it adds work for the client's developers.)
 3. What is it built on, and can it be named?
 4. Does the client keep it if they stop after the assessment?
+
+## Decision and copy (Dec 19, 2026)
+
+Ben chose the six-area scorecard. A fresh buyer-critic scored hero versions that list the six areas at 5 to 6 ("a vendor's feature list"; "your team" on a dashboard sounds like watching people) against 7 for the plain-language line. So the About hero keeps "what's being built, what it costs and what's at risk" and now says the dashboard "starts with the assessment". The six areas are listed in the assessment step of "How we'll work" (home, About, Wall), with team shown as a whole, never per developer.
