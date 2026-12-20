@@ -2,11 +2,19 @@ baseURL: 'http://localhost/'
 locale: 'en-US'
 title: 'Ben Johnson'
 enableRobotsTXT: true
+enableGitInfo: true
 
 taxonomies: {}
 
+outputFormats:
+  llms:
+    mediaType: text/plain
+    baseName: llms
+    isPlainText: true
+    notAlternative: true
+
 outputs:
-  home: [HTML]
+  home: [HTML, llms]
   section: [HTML]
 
 markup:

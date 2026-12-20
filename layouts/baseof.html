@@ -3,25 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  {{- /* seoTitle in front matter is the full search-result title (about 60 characters max). Run /critique before changing it. */ -}}
   {{- $title := cond .IsHome (printf "%s | Fractional CTO for $10M to $100M companies" site.Title) (printf "%s | %s" .Title site.Title) }}
+  {{- with .Params.seoTitle }}{{ $title = . }}{{ end }}
   <title>{{ $title }}</title>
-  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
-  <link rel="canonical" href="{{ .Permalink }}">
-  <meta property="og:title" content="{{ $title }}">
-  <meta property="og:description" content="{{ with .Description }}{{ . }}{{ else }}{{ site.Params.description }}{{ end }}">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="{{ .Permalink }}">
+  {{- .Store.Set "title" $title }}
+  {{ partial "seo.html" . }}
   <meta name="theme-color" content="#0A0B0D">
   <link rel="icon" href="{{ "img/favicon.svg" | relURL }}" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ "css/site.css" | relURL }}">
-  {{ if .IsHome -}}
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Ben Johnson","jobTitle":"Fractional CTO","url":"{{ site.BaseURL }}","sameAs":["{{ site.Params.linkedin }}"],"worksFor":{"@type":"Organization","name":"Particle41","url":"{{ site.Params.particle41 }}"},"address":{"@type":"PostalAddress","addressLocality":"Frisco","addressRegion":"TX","addressCountry":"US"}}
-  </script>
-  {{- end }}
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>

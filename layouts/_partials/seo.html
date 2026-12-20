@@ -1,0 +1,80 @@
+{{- /* SEO and AI-search tags. Facts here must match docs/copy-review/facts.md. */ -}}
+{{- $title := .Store.Get "title" -}}
+{{- $desc := cond (ne .Description "") .Description site.Params.description -}}
+{{- $image := "img/ben-headshot.jpg" | absURL -}}
+<meta name="description" content="{{ $desc }}">
+<meta name="author" content="{{ site.Params.author }}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="{{ .Permalink }}">
+<link rel="alternate" type="text/plain" title="llms.txt" href="{{ "llms.txt" | absURL }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:type" content="{{ cond .IsHome "website" (cond (eq .Layout "about") "profile" "website") }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $image }}">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="1000">
+<meta property="og:image:alt" content="Ben Johnson">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $desc }}">
+<meta name="twitter:image" content="{{ $image }}">
+{{- $base := site.BaseURL -}}
+{{- $person := dict
+  "@type" "Person"
+  "@id" (print $base "#ben")
+  "name" "Ben Johnson"
+  "jobTitle" "Fractional CTO"
+  "description" site.Params.description
+  "url" $base
+  "image" $image
+  "sameAs" (slice site.Params.linkedin)
+  "worksFor" (dict "@type" "Organization" "name" "Particle41" "url" site.Params.particle41)
+  "alumniOf" (dict "@type" "CollegeOrUniversity" "name" "Colorado School of Mines")
+  "knowsAbout" (slice "Fractional CTO" "Technology strategy" "Technology assessment" "AI strategy" "Software engineering leadership" "Scaling companies from $10M to $100M")
+  "address" (dict "@type" "PostalAddress" "addressLocality" "Frisco" "addressRegion" "TX" "addressCountry" "US")
+-}}
+{{- $service := dict
+  "@type" "ProfessionalService"
+  "@id" (print $base "#service")
+  "name" "Ben Johnson, Fractional CTO"
+  "description" site.Params.description
+  "url" $base
+  "image" $image
+  "founder" (dict "@id" (print $base "#ben"))
+  "serviceType" "Fractional CTO"
+  "areaServed" (dict "@type" "Country" "name" "United States")
+  "address" (dict "@type" "PostalAddress" "addressLocality" "Frisco" "addressRegion" "TX" "addressCountry" "US")
+  "hasOfferCatalog" (dict "@type" "OfferCatalog" "name" "Fractional CTO plan" "itemListElement" (slice
+    (dict "@type" "Offer" "name" "Technology assessment" "description" "A 3-week assessment of your systems, team, spend and risk, done by Ben personally. Free, no obligation; you keep the written report." "price" "0" "priceCurrency" "USD")
+    (dict "@type" "Offer" "name" "Workshop" "description" "A half-day workshop that produces a written 90-day plan: who does what, by when, with cost and impact per item." "price" "7500" "priceCurrency" "USD")
+    (dict "@type" "Offer" "name" "Fractional CTO engagement" "description" "A weekly slot with your leadership team, same-business-day replies, month to month after the first 90 days.")
+  ))
+-}}
+{{- $website := dict "@type" "WebSite" "@id" (print $base "#website") "url" $base "name" site.Title "publisher" (dict "@id" (print $base "#ben")) "inLanguage" "en-US" -}}
+{{- $page := dict
+  "@type" (cond (eq .Layout "about") "ProfilePage" "WebPage")
+  "@id" (print .Permalink "#webpage")
+  "url" .Permalink
+  "name" $title
+  "description" $desc
+  "isPartOf" (dict "@id" (print $base "#website"))
+  "about" (dict "@id" (print $base "#ben"))
+  "inLanguage" "en-US"
+-}}
+{{- with .Lastmod }}{{ if not .IsZero }}{{ $page = merge $page (dict "dateModified" (.Format "2006-01-02")) }}{{ end }}{{ end -}}
+{{- $graph := slice $person $service $website $page -}}
+{{- if not .IsHome -}}
+  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" "Home" "item" $base) (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink) -}}
+  {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) -}}
+{{- end -}}
+{{- if eq .Layout "wall" -}}
+  {{- $terms := slice -}}
+  {{- range $i, $w := hugo.Data.walls -}}
+    {{- $terms = $terms | append (dict "@type" "DefinedTerm" "name" $w.title "description" (print $w.line " " $w.why) "url" (print $.Permalink "#" $w.slug)) -}}
+  {{- end -}}
+  {{- $graph = $graph | append (dict "@type" "DefinedTermSet" "@id" (print .Permalink "#walls") "name" "The $10M Wall" "description" $desc "creator" (dict "@id" (print $base "#ben")) "hasDefinedTerm" $terms) -}}
+{{- end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
