@@ -10,18 +10,18 @@ Only claims listed here go on the site. Add a fact only when Ben confirms it, an
 - Five companies Ben was on the founding or early team of were acquired: OneTravel, Travel Ad Network, Arrivalist, Legalinc, Dockworks. Source: Ben (Dec 2026).
   - Arrivalist: acquired by AirDNA on July 17, 2023 (public record). Ben: founding team member.
   - Travel Ad Network: renamed Travora Media in 2011; its ad network business was acquired by JMG Exploration (MediaShift) in Feb 2013 (SEC filings). Ben was VP of Engineering 2007 to 2010.
-  - OneTravel: now part of Fareportal. Acquirer and year NOT yet confirmed. Don't name an acquirer or year until Ben confirms.
+  - OneTravel: now part of Fareportal. Ben chose to leave the acquirer and year unnamed (Dec 19, 2026).
 - Founder and CEO of Particle41 since 2014. Particle41 has shipped 100+ products with Ben.
 - Based in Frisco, Texas.
 
 ## Offer (confirmed by Ben, Dec 2026)
 
 - Plan: assessment, then workshop, then engagement.
-- Assessment: 2 to 3 weeks, fixed price $7,500 to $15,000 agreed up front, written report the client keeps, fee credited if they continue.
-- Workshop: half a day with the leadership team; output is a 90-day plan with cost and impact per item.
+- Assessment (changed by Ben, Dec 19, 2026): 3 weeks, always free, no obligation. The client keeps a written report. No dashboard during the assessment. (Replaces the old $7,500 to $15,000 paid assessment and its credit; don't use those.)
+- Workshop (Ben, Dec 19, 2026): flat $7,500, half a day, with whoever on the client's team should be in the room (not only leadership). Output: a written 90-day plan with cost and impact per item. Not credited toward the engagement.
 - Engagement: weekly slot with the leadership team, same-business-day replies, month to month after the first 90 days, 30 days' notice to leave.
 - Monthly engagement price (confirmed by Ben, Dec 19 2026): no number is published on the site; it's discussed on the call. The client gets the monthly price in writing with the assessment report, before committing to the engagement. The quoted price is locked for the first 90 days. After that, Ben gives 30 days' notice before any price change.
-- Visibility (confirmed by Ben, Dec 19, 2026): clients see what's being built, what it costs and what's at risk in real time, on a visual dashboard. The dashboard is a six-area scorecard: delivery, cost, quality, security, uptime and team (Ben chose it Dec 19, 2026; see 2026-12-19-dashboard-options.md). Team is shown as a whole, never per developer. The data is pulled automatically; the client's developers don't update it by hand (Ben, Dec 19, 2026). The dashboard starts with the assessment (Ben, Dec 19, 2026); if a client stops after the assessment, the dashboard ends; the written report is theirs to keep (Ben, Dec 19, 2026). A promise to every client: keep it only while it's true.
+- Visibility (confirmed by Ben, Dec 19, 2026): clients see what's being built, what it costs and what's at risk in real time, on a visual dashboard. The dashboard is a six-area scorecard: delivery, cost, quality, security, uptime and team (Ben chose it Dec 19, 2026; see 2026-12-19-dashboard-options.md). Team is shown as a whole, never per developer. The data is pulled automatically; the client's developers don't update it by hand (Ben, Dec 19, 2026). The dashboard starts with the monthly engagement and is included in the monthly price (Ben, Dec 19, 2026; replaces 'starts with the assessment'). It reads from code and tickets, cloud billing, security scans and accounting, with read-only access (Ben, Dec 19, 2026). It ends when the engagement ends. A promise to every client: keep it only while it's true.
 - Plan ownership (Ben, Dec 19, 2026): the client's team runs the 90-day plan day to day; Ben owns it and answers to the CEO.
 - Price drivers: Ben chose not to say on the site what sets the monthly price; it's discussed on the intro call (Dec 19, 2026).
 - Client cap: Ben chose not to state how many clients he takes at once (Dec 19, 2026). Don't publish a number. Ben also chose not to add a "you get me, not a delegate" promise (Dec 19, 2026).
@@ -30,11 +30,21 @@ Only claims listed here go on the site. Add a fact only when Ben confirms it, an
 
 ## Proof
 
+- Intro call: 30 minutes on Zoom, no pitch deck (Ben, Dec 19, 2026).
+- Career timeline titles and dates on the site: approved by Ben as accurate (Dec 19, 2026).
+
 - Optic Systems (approved by Wesley Hunt, Dec 2026): Particle41 worked inside Optic's platform for eight to nine months; Optic unveiled its new camera system at the CAI Annual Conference in June 2026; Wesley Hunt on the Particle Accelerator podcast: "The timeline on that camera got moved up almost a year and a half." Full draft: CMO/Case Studies/optic_systems_inspection_platform.md.
   - Other approved Wesley Hunt quotes from the same podcast and case study: "If we didn't have your team, this camera system that we're unveiling at CAI would be a year or two from now, at least." and "The three teams have come together to create one super team, in my opinion." (The three teams: Optic's own developers, Particle41, and a hardware engineering firm.)
   - Ben's role at Optic, approved by Wesley Hunt (per Ben, Dec 19, 2026): in the weekly leadership meeting; set the product team's process from design to release; flagged when sales was promising features that weren't ready; drew the line between Optic's platform and a related product. Source: Ben's leadership-call notes, Aug to Oct 2026. Don't tie this role to the year and a half, which came before these notes.
   - Ben has a material connection to Optic beyond Particle41 (Dec 19, 2026). Any Optic quote needs a short disclosure of it; amounts and details stay private. Approved wording: "I'm also an investor in Optic."
   - Ben used Optic as his proof in place of Bizee (Dec 19, 2026). The podcast quotes are about Particle41's work: don't call Ben Optic's CTO, and describe his role only as approved above.
+- Forte Online Music Lessons (published case study, Particle41 site; quotes from Hunter McGranahan, Co-Founder and Chief Product Officer, Forte):
+  - Ben was the person Particle41 provided who "served as a chief technology officer" for Forte (Ben, Dec 19, 2026).
+  - Hunter: "As soon as we partnered with Particle41, they staffed us with talented software developers that also included a project manager, a quality assurance person, and someone who served as a chief technology officer."
+  - Hunter: "One of our best features, having a second camera to show a view of finger positions, was an idea contributed by one of the developers supplied by Particle41. It was a game changer."
+  - About 30 days to a proof of concept and about 90 more to a beta users could test; the platform hosted 1.8 million minutes of music lessons in its launch year. Don't state a launch year (the case study says both 2021 and 2022).
+  - Ben has invested in Forte. Approved disclosure: "I'm also an investor in Forte." No amounts.
+  - The quotes are Hunter's words from the published case study; quote them exactly.
 - Particle41's own AI agents: cut annual vendor spend by more than $100,000 while increasing adoption and efficiency. Source: Ben (Dec 2026). Efficiency has no number yet; don't claim one.
 
 ## Not yet approved (don't use)
