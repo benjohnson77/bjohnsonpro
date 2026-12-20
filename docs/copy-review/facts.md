@@ -17,7 +17,7 @@ Only claims listed here go on the site. Add a fact only when Ben confirms it, an
 ## Offer (confirmed by Ben, Dec 2026)
 
 - Plan: assessment, then workshop, then engagement.
-- Assessment (changed by Ben, Dec 19, 2026): 3 weeks, always free, no obligation. The client keeps a written report. No dashboard during the assessment. (Replaces the old $7,500 to $15,000 paid assessment and its credit; don't use those.)
+- Assessment (changed by Ben, Dec 19, 2026): 3 weeks, always free, no obligation. The client keeps a written report. No dashboard during the assessment. Ben does the assessment personally and writes the report. Why it's free: it's how Ben and the client find out whether he can help before either spends money. Client team time for the assessment is not published; discussed on the call (Ben, Dec 19, 2026). (Replaces the old $7,500 to $15,000 paid assessment and its credit; don't use those.)
 - Workshop (Ben, Dec 19, 2026): flat $7,500, half a day, with whoever on the client's team should be in the room (not only leadership). Output: a written 90-day plan with cost and impact per item. Not credited toward the engagement.
 - Engagement: weekly slot with the leadership team, same-business-day replies, month to month after the first 90 days, 30 days' notice to leave.
 - Monthly engagement price (confirmed by Ben, Dec 19 2026): no number is published on the site; it's discussed on the call. The client gets the monthly price in writing with the assessment report, before committing to the engagement. The quoted price is locked for the first 90 days. After that, Ben gives 30 days' notice before any price change.
