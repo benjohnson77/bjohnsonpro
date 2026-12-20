@@ -3,7 +3,7 @@
 // (older Hugo fails on this site). Deploy command: the default "npx wrangler deploy".
 {
   "name": "bjohnsonpro",
-  "compatibility_date": "2026-12-01",
+  "compatibility_date": "2026-07-01",
   "assets": {
     "directory": "./public",
     "not_found_handling": "404-page",
