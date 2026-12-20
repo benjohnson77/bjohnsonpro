@@ -140,3 +140,9 @@ Removed the repeated "answer to you" from the lead (the headline keeps it). Ben'
 > I own the plan with your developers, not around them. You see what's being built, what it costs and what's at risk on a live dashboard, so you make those calls with confidence, not at 11pm on a hunch.
 
 To reach 8: an anonymized dashboard screenshot under the lead, and say whether the dashboard is part of the assessment or the engagement.
+
+## Dashboard timing and CTO credentials in the About lead (Dec 19, 2026)
+
+Ben: the dashboard starts with the assessment (facts.md). Added to the "How we'll work" assessment step. In the About hero, added the approved roles ("co-founder and CTO of Legalinc and later CTO of Dockworks") and changed "with confidence" to "on facts". Fresh critics: 7/10 both rounds. The second dashboard mention in the first-step line read as a sales hook, so it was cut.
+
+The About top has plateaued at 7. To move it, critics want: what the dashboard shows and who keeps it current (or a screenshot), one outcome from Legalinc or Dockworks, and proof from a fractional CTO client.
